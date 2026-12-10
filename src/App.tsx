@@ -1,5 +1,6 @@
 import { Suspense, lazy } from 'react';
 import { BrowserRouter, Routes, Route, Navigate } from 'react-router-dom';
+import { LazyMotion, domAnimation } from 'framer-motion';
 import { RootLayout } from './layouts/RootLayout';
 import { PageLoader } from './components/common/PageLoader';
 
@@ -14,10 +15,12 @@ const ContactPage = lazy(() => import('./pages/ContactPage').then(m => ({ defaul
 const BookCallPage = lazy(() => import('./pages/BookCallPage').then(m => ({ default: m.BookCallPage })));
 const PrivacyPolicyPage = lazy(() => import('./pages/PrivacyPolicyPage').then(m => ({ default: m.PrivacyPolicyPage })));
 const TermsPage = lazy(() => import('./pages/TermsPage').then(m => ({ default: m.TermsPage })));
+const NotFoundPage = lazy(() => import('./pages/NotFoundPage').then(m => ({ default: m.NotFoundPage })));
 
 export function App() {
   return (
-    <BrowserRouter>
+    <LazyMotion features={domAnimation}>
+      <BrowserRouter>
       <Routes>
         <Route path="/" element={<RootLayout />}>
           <Route
@@ -69,6 +72,14 @@ export function App() {
             }
           />
           <Route
+            path="careers"
+            element={
+              <Suspense fallback={<PageLoader />}>
+                <NotFoundPage />
+              </Suspense>
+            }
+          />
+          <Route
             path="contact"
             element={
               <Suspense fallback={<PageLoader />}>
@@ -101,10 +112,19 @@ export function App() {
             }
           />
           <Route path="terms-of-service" element={<Navigate to="/terms-and-conditions" replace />} />
-          <Route path="*" element={<Navigate to="/" replace />} />
+          <Route
+            path="404"
+            element={
+              <Suspense fallback={<PageLoader />}>
+                <NotFoundPage />
+              </Suspense>
+            }
+          />
+          <Route path="*" element={<Navigate to="/404" replace />} />
         </Route>
       </Routes>
-    </BrowserRouter>
+      </BrowserRouter>
+    </LazyMotion>
   );
 }
 

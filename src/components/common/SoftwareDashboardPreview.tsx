@@ -35,38 +35,38 @@ export const SoftwareDashboardPreview: React.FC = () => {
       </div>
 
       {/* 2. Interactive View Switcher Tabs */}
-      <div className="flex items-center gap-1.5 mt-3.5 p-1 rounded-xl bg-[#03050A]/70 border border-[#258BFF]/20 text-[11px] font-medium text-[#AAB7C8]">
+      <div className="grid grid-cols-3 gap-1 sm:gap-1.5 mt-3.5 p-1 rounded-xl bg-[#03050A]/70 border border-[#258BFF]/20 text-[10px] sm:text-[11px] font-medium text-[#AAB7C8]">
         <button
           onClick={() => setActiveTab('overview')}
-          className={`flex-1 py-1.5 px-2.5 rounded-lg transition-all flex items-center justify-center gap-1.5 ${
+          className={`min-w-0 py-1.5 px-1.5 sm:px-2.5 rounded-lg transition-all flex flex-col sm:flex-row items-center justify-center gap-1 sm:gap-1.5 leading-tight text-center ${
             activeTab === 'overview'
               ? 'bg-[#1264FF]/25 text-[#00C8FF] border border-[#00C8FF]/40 shadow-[0_0_12px_rgba(0,200,255,0.2)] font-semibold'
               : 'hover:text-white hover:bg-[#070D18]'
           }`}
         >
-          <Activity className="w-3 h-3" />
+          <Activity className="w-3 h-3 shrink-0" />
           <span>Architecture</span>
         </button>
         <button
           onClick={() => setActiveTab('erp')}
-          className={`flex-1 py-1.5 px-2.5 rounded-lg transition-all flex items-center justify-center gap-1.5 ${
+          className={`min-w-0 py-1.5 px-1.5 sm:px-2.5 rounded-lg transition-all flex flex-col sm:flex-row items-center justify-center gap-1 sm:gap-1.5 leading-tight text-center ${
             activeTab === 'erp'
               ? 'bg-[#1264FF]/25 text-[#00C8FF] border border-[#00C8FF]/40 shadow-[0_0_12px_rgba(0,200,255,0.2)] font-semibold'
               : 'hover:text-white hover:bg-[#070D18]'
           }`}
         >
-          <Receipt className="w-3 h-3" />
+          <Receipt className="w-3 h-3 shrink-0" />
           <span>ERP &amp; Invoicing</span>
         </button>
         <button
           onClick={() => setActiveTab('cloud')}
-          className={`flex-1 py-1.5 px-2.5 rounded-lg transition-all flex items-center justify-center gap-1.5 ${
+          className={`min-w-0 py-1.5 px-1.5 sm:px-2.5 rounded-lg transition-all flex flex-col sm:flex-row items-center justify-center gap-1 sm:gap-1.5 leading-tight text-center ${
             activeTab === 'cloud'
               ? 'bg-[#1264FF]/25 text-[#00C8FF] border border-[#00C8FF]/40 shadow-[0_0_12px_rgba(0,200,255,0.2)] font-semibold'
               : 'hover:text-white hover:bg-[#070D18]'
           }`}
         >
-          <Server className="w-3 h-3" />
+          <Server className="w-3 h-3 shrink-0" />
           <span>Cloud &amp; Security</span>
         </button>
       </div>

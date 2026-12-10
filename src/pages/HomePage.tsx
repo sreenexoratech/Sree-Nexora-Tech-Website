@@ -148,7 +148,7 @@ export const HomePage: React.FC = () => {
         <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 z-10">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center">
             {/* Left Content Column */}
-            <ScrollReveal direction="up" delay={0.05} duration={0.6} className="lg:col-span-7 text-center lg:text-left">
+            <div className="lg:col-span-7 text-center lg:text-left">
               {/* Hero Badge */}
               <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full text-xs font-semibold tracking-wider uppercase mb-6 bg-[#070D18]/90 border border-[#00C8FF]/35 text-[#00C8FF] shadow-[0_0_20px_rgba(0,200,255,0.25)] backdrop-blur-md">
                 <span className="w-2 h-2 rounded-full bg-[#00C8FF] animate-pulse" />
@@ -225,12 +225,12 @@ export const HomePage: React.FC = () => {
                   <span>Cloud &amp; On-Premise Deployments</span>
                 </div>
               </div>
-            </ScrollReveal>
+            </div>
 
             {/* Right Interactive Tech Simulation Frame (Dashboard Preview) */}
-            <ScrollReveal direction="up" delay={0.2} duration={0.65} className="lg:col-span-5 relative">
+            <div className="lg:col-span-5 relative">
               <SoftwareDashboardPreview />
-            </ScrollReveal>
+            </div>
           </div>
         </div>
       </section>

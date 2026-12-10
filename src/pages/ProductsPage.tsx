@@ -6,7 +6,8 @@ import { TechBackground } from '../components/common/TechBackground';
 import { productsData, productCategories } from '../data/products';
 import { SEOHead } from '../components/common/SEOHead';
 import { getBreadcrumbSchema, getOrganizationSchema } from '../lib/schema';
-import { ScrollReveal, StaggerContainer, StaggerItem } from '../components/common/ScrollReveal';
+import { m } from 'framer-motion';
+import { ScrollReveal } from '../components/common/ScrollReveal';
 import type { ProductItem } from '../types';
 import {
   Sparkles,
@@ -23,14 +24,17 @@ export const ProductsPage: React.FC = () => {
   const [activeDemoProduct, setActiveDemoProduct] = useState<ProductItem | null>(null);
   const [isDemoModalOpen, setIsDemoModalOpen] = useState<boolean>(false);
 
+  const normalizedQuery = searchQuery.trim().toLowerCase();
+
   const filteredProducts = productsData.filter((product) => {
     const matchesCategory =
       selectedCategory === 'All Products' || product.category === selectedCategory;
     const matchesSearch =
-      product.name.toLowerCase().includes(searchQuery.toLowerCase()) ||
-      product.shortDescription.toLowerCase().includes(searchQuery.toLowerCase()) ||
-      product.features.some((f) => f.toLowerCase().includes(searchQuery.toLowerCase())) ||
-      product.category.toLowerCase().includes(searchQuery.toLowerCase());
+      !normalizedQuery ||
+      product.name.toLowerCase().includes(normalizedQuery) ||
+      product.shortDescription.toLowerCase().includes(normalizedQuery) ||
+      product.features.some((f) => f.toLowerCase().includes(normalizedQuery)) ||
+      product.category.toLowerCase().includes(normalizedQuery);
     return matchesCategory && matchesSearch;
   });
 
@@ -126,16 +130,25 @@ export const ProductsPage: React.FC = () => {
             </button>
           </div>
         ) : (
-          <StaggerContainer staggerDelay={0.08} className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-            {filteredProducts.map((product) => (
-              <StaggerItem key={product.id}>
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            {filteredProducts.map((product, index) => (
+              <m.div
+                key={product.id}
+                initial={{ opacity: 0, y: 16 }}
+                animate={{ opacity: 1, y: 0 }}
+                transition={{
+                  duration: 0.35,
+                  delay: Math.min(index * 0.05, 0.25),
+                  ease: [0.22, 1, 0.36, 1]
+                }}
+              >
                 <ProductCard
                   product={product}
                   onRequestDemo={handleOpenDemoModal}
                 />
-              </StaggerItem>
+              </m.div>
             ))}
-          </StaggerContainer>
+          </div>
         )}
       </div>
 

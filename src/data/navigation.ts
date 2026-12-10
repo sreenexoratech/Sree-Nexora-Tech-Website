@@ -70,6 +70,10 @@ export const navigationLinks: NavItem[] = [
     href: '/products'
   },
   {
+    title: 'Careers',
+    href: '/careers'
+  },
+  {
     title: 'Contact Us',
     href: '/contact'
   }

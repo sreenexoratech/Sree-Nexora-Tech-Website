@@ -1,5 +1,5 @@
 import React from 'react';
-import { motion } from 'framer-motion';
+import { m } from 'framer-motion';
 
 interface ScrollRevealProps {
   children: React.ReactNode;
@@ -35,7 +35,7 @@ export const ScrollReveal: React.FC<ScrollRevealProps> = ({
   };
 
   return (
-    <motion.div
+    <m.div
       initial={getInitialPosition()}
       whileInView={{ opacity: 1, x: 0, y: 0 }}
       viewport={{ once: true, margin: '-40px' }}
@@ -47,7 +47,7 @@ export const ScrollReveal: React.FC<ScrollRevealProps> = ({
       className={className}
     >
       {children}
-    </motion.div>
+    </m.div>
   );
 };
 
@@ -65,7 +65,7 @@ export const StaggerContainer: React.FC<StaggerContainerProps> = ({
   delayChildren = 0.05
 }) => {
   return (
-    <motion.div
+    <m.div
       initial="hidden"
       whileInView="visible"
       viewport={{ once: true, margin: '-50px' }}
@@ -81,7 +81,7 @@ export const StaggerContainer: React.FC<StaggerContainerProps> = ({
       className={className}
     >
       {children}
-    </motion.div>
+    </m.div>
   );
 };
 
@@ -97,7 +97,7 @@ export const StaggerItem: React.FC<StaggerItemProps> = ({
   yOffset = 20
 }) => {
   return (
-    <motion.div
+    <m.div
       variants={{
         hidden: { opacity: 0, y: yOffset },
         visible: {
@@ -112,7 +112,7 @@ export const StaggerItem: React.FC<StaggerItemProps> = ({
       className={className}
     >
       {children}
-    </motion.div>
+    </m.div>
   );
 };
 
@@ -121,14 +121,13 @@ export const PageTransition: React.FC<{ children: React.ReactNode; className?: s
   className = ''
 }) => {
   return (
-    <motion.div
-      initial={{ opacity: 0, y: 8 }}
+    <m.div
+      initial={{ opacity: 0.99, y: 6 }}
       animate={{ opacity: 1, y: 0 }}
-      exit={{ opacity: 0, y: -8 }}
-      transition={{ duration: 0.35, ease: [0.22, 1, 0.36, 1] }}
+      transition={{ duration: 0.25, ease: [0.22, 1, 0.36, 1] }}
       className={className}
     >
       {children}
-    </motion.div>
+    </m.div>
   );
 };

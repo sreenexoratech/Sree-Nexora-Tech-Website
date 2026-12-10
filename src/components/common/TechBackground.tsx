@@ -3,10 +3,19 @@ import React from 'react';
 export const TechBackground: React.FC = () => {
   return (
     <div className="absolute inset-0 overflow-hidden pointer-events-none z-0">
-      {/* 1. Deep Radial Ambient Lighting */}
-      <div className="absolute -top-32 left-1/2 -translate-x-1/2 w-[900px] h-[550px] bg-gradient-to-b from-[#1264FF]/20 via-[#00C8FF]/10 to-transparent blur-[140px] opacity-70" />
-      <div className="absolute top-1/4 -right-24 w-[480px] h-[480px] bg-[#258BFF]/15 rounded-full blur-[130px] opacity-60" />
-      <div className="absolute top-1/3 -left-24 w-[420px] h-[420px] bg-[#00C8FF]/12 rounded-full blur-[120px] opacity-50" />
+      {/* 1. Deep Radial Ambient Lighting (GPU-friendly gradients, no heavy blur filters) */}
+      <div
+        className="absolute -top-32 left-1/2 -translate-x-1/2 w-[900px] h-[550px] opacity-75"
+        style={{ background: 'radial-gradient(ellipse at center, rgba(18,100,255,0.22) 0%, rgba(0,200,255,0.08) 45%, transparent 72%)' }}
+      />
+      <div
+        className="absolute top-1/4 -right-24 w-[520px] h-[520px] opacity-65"
+        style={{ background: 'radial-gradient(circle at center, rgba(37,139,255,0.18) 0%, transparent 70%)' }}
+      />
+      <div
+        className="absolute top-1/3 -left-24 w-[460px] h-[460px] opacity-55"
+        style={{ background: 'radial-gradient(circle at center, rgba(0,200,255,0.14) 0%, transparent 70%)' }}
+      />
 
       {/* 2. Digital Matrix Grid Perspective */}
       <div className="absolute inset-0 bg-digital-grid opacity-35 [mask-image:radial-gradient(ellipse_at_center,black_40%,transparent_80%)]" />
@@ -81,7 +90,7 @@ export const TechBackground: React.FC = () => {
       {/* 4. Animated Laser Sweep Beam */}
       <div className="absolute top-0 left-0 w-full h-[600px] overflow-hidden opacity-40">
         <div
-          className="absolute -inset-x-full top-1/4 h-[2px] bg-gradient-to-r from-transparent via-[#00C8FF] to-transparent animate-laser-sweep blur-[1px]"
+          className="absolute -inset-x-full top-1/4 h-[2px] bg-gradient-to-r from-transparent via-[#00C8FF] to-transparent animate-laser-sweep will-change-transform"
         />
       </div>
 

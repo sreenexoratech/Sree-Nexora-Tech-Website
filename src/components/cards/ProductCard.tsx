@@ -36,15 +36,27 @@ export const ProductCard: React.FC<ProductCardProps> = ({
       )}
     >
       {/* Product Mockup Header Preview */}
-      <div className="relative h-52 sm:h-56 w-full bg-gradient-to-b from-[#0A1424] to-[#03050A] flex flex-col items-center justify-center p-4 border-b border-[#0A1424] overflow-hidden">
+      <div className="relative min-h-[13.5rem] sm:min-h-[14.5rem] w-full bg-gradient-to-b from-[#0A1424] to-[#03050A] flex flex-col items-center justify-between p-3 sm:p-4 border-b border-[#0A1424] overflow-hidden">
         {/* Abstract Blueprint Grid Pattern */}
         <div className="absolute inset-0 bg-[linear-gradient(to_right,rgba(37,139,255,0.08)_1px,transparent_1px),linear-gradient(to_bottom,rgba(37,139,255,0.08)_1px,transparent_1px)] bg-[size:20px_20px] opacity-40" />
 
         {/* Ambient Glow */}
         <div className="absolute -top-12 w-44 h-44 bg-[#00C8FF]/15 rounded-full blur-3xl group-hover:bg-[#00C8FF]/30 transition-colors duration-500" />
 
+        {/* Category & Status Badges */}
+        <div className="relative z-10 w-full flex flex-wrap items-center justify-between gap-1.5 mb-3">
+          <span className="inline-flex items-center gap-1 px-2 sm:px-2.5 py-1 rounded-lg text-[9px] sm:text-[10px] font-semibold tracking-wider uppercase bg-[#03050A]/90 text-[#00C8FF] border border-[#00C8FF]/30 backdrop-blur-md max-w-full">
+            <Layers className="w-3 h-3 text-[#00C8FF] shrink-0" />
+            <span className="truncate">{product.category}</span>
+          </span>
+          <span className="inline-flex items-center gap-1 px-2 sm:px-2.5 py-1 rounded-lg text-[9px] sm:text-[10px] font-semibold tracking-wider uppercase bg-emerald-950/90 text-emerald-400 border border-emerald-500/30 backdrop-blur-md font-mono max-w-full">
+            <ShieldCheck className="w-3 h-3 shrink-0" />
+            <span className="truncate">{product.badge || product.status}</span>
+          </span>
+        </div>
+
         {/* Browser / Application Frame Mockup */}
-        <div className="relative w-full max-w-[320px] sm:max-w-[350px] rounded-xl bg-[#03050A]/95 border border-[#258BFF]/30 shadow-2xl p-3 transform group-hover:scale-[1.02] transition-transform duration-300">
+        <div className="relative my-auto w-full max-w-[320px] sm:max-w-[350px] rounded-xl bg-[#03050A]/95 border border-[#258BFF]/30 shadow-2xl p-3 transform group-hover:scale-[1.02] transition-transform duration-300">
           {/* Top Window Bar */}
           <div className="flex items-center justify-between pb-2 border-b border-[#0A1424] mb-2">
             <div className="flex items-center gap-1.5">
@@ -83,20 +95,6 @@ export const ProductCard: React.FC<ProductCardProps> = ({
               </div>
             </div>
           </div>
-        </div>
-
-        {/* Category & Status Badges */}
-        <div className="absolute top-3 left-3">
-          <span className="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg text-[10px] font-semibold tracking-wider uppercase bg-[#03050A]/90 text-[#00C8FF] border border-[#00C8FF]/30 backdrop-blur-md">
-            <Layers className="w-3 h-3 text-[#00C8FF]" />
-            {product.category}
-          </span>
-        </div>
-        <div className="absolute top-3 right-3">
-          <span className="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg text-[10px] font-semibold tracking-wider uppercase bg-emerald-950/90 text-emerald-400 border border-emerald-500/30 backdrop-blur-md font-mono">
-            <ShieldCheck className="w-3 h-3" />
-            {product.badge || product.status}
-          </span>
         </div>
       </div>
 
