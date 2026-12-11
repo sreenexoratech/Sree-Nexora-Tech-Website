@@ -15,6 +15,7 @@ export const NotFoundPage: React.FC = () => {
         title="404 - Page Not Found | Sree Nexora Tech"
         description="The page you are looking for is not available right now."
         canonicalPath={pathname}
+        noIndex={true}
       />
 
       <TechBackground />

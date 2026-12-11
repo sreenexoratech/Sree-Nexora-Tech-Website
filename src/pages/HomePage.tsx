@@ -131,8 +131,8 @@ export const HomePage: React.FC = () => {
   return (
     <div className="relative overflow-hidden bg-[#03050A]">
       <SEOHead
-        title={`${companyData.legalName} | Enterprise Software, Cloud ERP & AI Solutions`}
-        description="Sree Nexora Tech Pvt Ltd is a premier software company in Tamil Nadu, India. Delivering enterprise ERP/CRM systems, rapid GST billing software, high-performance web applications, mobile apps, and AI-driven automation."
+        title="Sree Nexora Tech | Enterprise Software, Cloud ERP & AI"
+        description="Sree Nexora Tech Pvt Ltd builds enterprise ERP/CRM systems, GST billing software, high-speed web & mobile apps, and AI automation in Tamil Nadu, India."
         keywords="Sree Nexora Tech, software company Tamil Nadu, enterprise ERP software India, custom software development, GST billing software, web application development Coimbatore Chennai, hospital management software, LMS portal, mobile app development, AI business automation"
         canonicalPath="/"
         jsonLd={getGlobalSchemaGraph()}

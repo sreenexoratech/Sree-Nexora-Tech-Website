@@ -14,7 +14,7 @@ import type { CompanyInfo, SocialLinkItem } from '../types';
 const env = (import.meta as any).env || {};
 
 // Canonical Site Domain (Configurable via environment)
-export const SITE_URL = env.VITE_SITE_URL || 'https://sreenexoratech.com';
+export const SITE_URL = env.VITE_SITE_URL || 'https://www.sreenexoratech.com';
 
 // Verified Base Contact Placeholders & Configurable Overrides
 const COMPANY_EMAIL = env.VITE_COMPANY_EMAIL || 'sreenexoratechpvtltd@gmail.com';

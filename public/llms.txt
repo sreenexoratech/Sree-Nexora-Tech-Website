@@ -12,36 +12,36 @@ Sree Nexora Tech Pvt Ltd (Brand: Nexora Tech) designs, builds, and deploys scala
 
 ## Core Pages
 
-- [Home](https://sreenexoratech.com/): Overview of enterprise software engineering, turnkey SaaS products, tech stack, portfolio, and FAQ.
-- [About Nexora](https://sreenexoratech.com/about): Company mission, engineering principles, IP ownership policy, and core capabilities.
-- [Services Directory](https://sreenexoratech.com/services): Full catalog of 10 enterprise IT and software development verticals.
-- [Software Products](https://sreenexoratech.com/products): Turnkey business software suite with demos and architecture specifications.
-- [Book a Strategy Call](https://sreenexoratech.com/book-a-call): Schedule a 30-minute technical architecture discovery session.
-- [Contact Us](https://sreenexoratech.com/contact): Direct consultation inquiry form, verified office map, and engineering helpdesk.
+- [Home](https://www.sreenexoratech.com/): Overview of enterprise software engineering, turnkey SaaS products, tech stack, portfolio, and FAQ.
+- [About Nexora](https://www.sreenexoratech.com/about): Company mission, engineering principles, IP ownership policy, and core capabilities.
+- [Services Directory](https://www.sreenexoratech.com/services): Full catalog of 10 enterprise IT and software development verticals.
+- [Software Products](https://www.sreenexoratech.com/products): Turnkey business software suite with demos and architecture specifications.
+- [Book a Strategy Call](https://www.sreenexoratech.com/book-a-call): Schedule a 30-minute technical architecture discovery session.
+- [Contact Us](https://www.sreenexoratech.com/contact): Direct consultation inquiry form, verified office map, and engineering helpdesk.
 
 ## Core Services
 
-- [Website Development](https://sreenexoratech.com/services/website-development): High-speed React, Next.js, and TypeScript web applications engineered for Core Web Vitals and SEO.
-- [E-Commerce Development](https://sreenexoratech.com/services/ecommerce-development): Conversion-optimized storefronts, B2B wholesale portals, and Razorpay/Cashfree payment integrations.
-- [CRM Software](https://sreenexoratech.com/services/crm-software): Custom lead tracking, automated sales pipelines, and customer lifecycle management.
-- [ERP Software](https://sreenexoratech.com/services/erp-software): Multi-branch cloud ERP connecting procurement, manufacturing, warehouse inventory, and accounting.
-- [Billing Software](https://sreenexoratech.com/services/billing-software): Fast GST e-invoicing, retail POS, thermal printing, and e-Way bill synchronization.
-- [Inventory Management Software](https://sreenexoratech.com/services/inventory-management): Real-time stock tracking, barcode workflows, batch/expiry alerts, and multi-warehouse sync.
-- [LMS Software](https://sreenexoratech.com/services/lms-software): Digital academy portal, encrypted video streaming, online exams, and student fee management.
-- [HRMS Software](https://sreenexoratech.com/services/hrms-software): Biometric attendance integration, automated payroll, PF/ESI statutory deductions, and leave portals.
-- [Custom Software Development](https://sreenexoratech.com/services/custom-software): Bespoke microservices, API integrations, and AI business automation workflows.
-- [Digital Marketing](https://sreenexoratech.com/services/digital-marketing): Technical SEO, Generative Engine Optimization (GEO), local search, and performance PPC campaigns.
+- [Website Development](https://www.sreenexoratech.com/services/website-development): High-speed React, Next.js, and TypeScript web applications engineered for Core Web Vitals and SEO.
+- [E-Commerce Development](https://www.sreenexoratech.com/services/ecommerce-development): Conversion-optimized storefronts, B2B wholesale portals, and Razorpay/Cashfree payment integrations.
+- [CRM Software](https://www.sreenexoratech.com/services/crm-software): Custom lead tracking, automated sales pipelines, and customer lifecycle management.
+- [ERP Software](https://www.sreenexoratech.com/services/erp-software): Multi-branch cloud ERP connecting procurement, manufacturing, warehouse inventory, and accounting.
+- [Billing Software](https://www.sreenexoratech.com/services/billing-software): Fast GST e-invoicing, retail POS, thermal printing, and e-Way bill synchronization.
+- [Inventory Management Software](https://www.sreenexoratech.com/services/inventory-management): Real-time stock tracking, barcode workflows, batch/expiry alerts, and multi-warehouse sync.
+- [LMS Software](https://www.sreenexoratech.com/services/lms-software): Digital academy portal, encrypted video streaming, online exams, and student fee management.
+- [HRMS Software](https://www.sreenexoratech.com/services/hrms-software): Biometric attendance integration, automated payroll, PF/ESI statutory deductions, and leave portals.
+- [Custom Software Development](https://www.sreenexoratech.com/services/custom-software): Bespoke microservices, API integrations, and AI business automation workflows.
+- [Digital Marketing](https://www.sreenexoratech.com/services/digital-marketing): Technical SEO, Generative Engine Optimization (GEO), local search, and performance PPC campaigns.
 
 ## Proprietary Software Products
 
-- [Nexora Rapid POS & Billing](https://sreenexoratech.com/products/billing-software): High-throughput retail POS and wholesale GST billing with offline-first local sync.
-- [Nexora Enterprise ERP](https://sreenexoratech.com/products/erp-software): Multi-branch manufacturing, inventory, procurement, and statutory accounting suite.
-- [Nexora CRM Flow](https://sreenexoratech.com/products/crm-software): Sales funnel automation, WhatsApp lead sync, and pipeline analytics.
-- [Nexora StockGrid Inventory](https://sreenexoratech.com/products/inventory-management): Barcode-driven warehouse control with reorder automation and multi-store transfers.
-- [Nexora Workforce HRMS](https://sreenexoratech.com/products/hrms-software): Automated payroll, biometric eSSL/ZK attendance sync, and compliance engine.
-- [Nexora EduLMS Academy](https://sreenexoratech.com/products/lms-software): Complete institute LMS with live classes, assessment engine, and attendance tracking.
+- [Nexora Rapid POS & Billing](https://www.sreenexoratech.com/products/billing-software): High-throughput retail POS and wholesale GST billing with offline-first local sync.
+- [Nexora Enterprise ERP](https://www.sreenexoratech.com/products/erp-software): Multi-branch manufacturing, inventory, procurement, and statutory accounting suite.
+- [Nexora CRM Flow](https://www.sreenexoratech.com/products/crm-software): Sales funnel automation, WhatsApp lead sync, and pipeline analytics.
+- [Nexora StockGrid Inventory](https://www.sreenexoratech.com/products/inventory-management): Barcode-driven warehouse control with reorder automation and multi-store transfers.
+- [Nexora Workforce HRMS](https://www.sreenexoratech.com/products/hrms-software): Automated payroll, biometric eSSL/ZK attendance sync, and compliance engine.
+- [Nexora EduLMS Academy](https://www.sreenexoratech.com/products/lms-software): Complete institute LMS with live classes, assessment engine, and attendance tracking.
 
 ## Legal & Policies
 
-- [Privacy Policy](https://sreenexoratech.com/privacy-policy): Data collection, security practices, and privacy terms.
-- [Terms and Conditions](https://sreenexoratech.com/terms-and-conditions): Software licensing, IP ownership, and service terms.
+- [Privacy Policy](https://www.sreenexoratech.com/privacy-policy): Data collection, security practices, and privacy terms.
+- [Terms and Conditions](https://www.sreenexoratech.com/terms-and-conditions): Software licensing, IP ownership, and service terms.

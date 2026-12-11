@@ -17,16 +17,16 @@
   @font-face {
     font-family: 'Inter Fallback';
     src: local('Arial'), local('Segoe UI'), local('Roboto');
-    size-adjust: 107%;
-    ascent-override: 90%;
-    descent-override: 22%;
+    size-adjust: 101%;
+    ascent-override: 96%;
+    descent-override: 24%;
     line-gap-override: 0%;
   }
 
   @font-face {
     font-family: 'Plus Jakarta Sans Fallback';
     src: local('Arial'), local('Segoe UI'), local('Roboto');
-    size-adjust: 104%;
+    size-adjust: 101%;
     ascent-override: 96%;
     descent-override: 24%;
     line-gap-override: 0%;

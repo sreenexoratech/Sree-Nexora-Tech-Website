@@ -126,7 +126,7 @@ export const aioFaqList = [
   {
     question: 'How can a business book a strategy consultation or request a software demo?',
     answer:
-      'Businesses can schedule an engineering strategy session or request a custom software demonstration through the official website booking portal (https://sreenexoratech.com/contact), via email at sreenexoratechpvtltd@gmail.com, or through the direct engineering WhatsApp desk at +91 72004 47570.'
+      'Businesses can schedule an engineering strategy session or request a custom software demonstration through the official website booking portal (https://www.sreenexoratech.com/contact), via email at sreenexoratechpvtltd@gmail.com, or through the direct engineering WhatsApp desk at +91 72004 47570.'
   }
 ];
 

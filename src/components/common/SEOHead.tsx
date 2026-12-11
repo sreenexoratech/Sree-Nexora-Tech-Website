@@ -9,6 +9,7 @@ export interface SEOHeadProps {
   canonicalPath?: string;
   ogType?: 'website' | 'article' | 'product';
   ogImage?: string;
+  noIndex?: boolean;
   jsonLd?: Record<string, any> | Record<string, any>[];
 }
 
@@ -19,6 +20,7 @@ export const SEOHead: React.FC<SEOHeadProps> = ({
   canonicalPath = '',
   ogType = 'website',
   ogImage = `${SITE_URL}/brand-logo.png`,
+  noIndex = false,
   jsonLd
 }) => {
   useEffect(() => {
@@ -45,7 +47,13 @@ export const SEOHead: React.FC<SEOHeadProps> = ({
       setMetaTag('name', 'keywords', keywords);
     }
     setMetaTag('name', 'author', companyData.legalName);
-    setMetaTag('name', 'robots', 'index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1');
+    setMetaTag(
+      'name',
+      'robots',
+      noIndex
+        ? 'noindex, nofollow'
+        : 'index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1'
+    );
 
     // 3. Set Geographic / GEO Meta Tags
     setMetaTag('name', 'geo.region', 'IN-TN');
@@ -95,7 +103,7 @@ export const SEOHead: React.FC<SEOHeadProps> = ({
       ? { '@context': 'https://schema.org', '@graph': finalSchema }
       : finalSchema;
     scriptTag.textContent = JSON.stringify(schemaData);
-  }, [title, description, keywords, canonicalPath, ogType, ogImage, jsonLd]);
+  }, [title, description, keywords, canonicalPath, ogType, ogImage, noIndex, jsonLd]);
 
   return null;
 };

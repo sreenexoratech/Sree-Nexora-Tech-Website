@@ -2,18 +2,18 @@ import React from 'react';
 
 export const TechBackground: React.FC = () => {
   return (
-    <div className="absolute inset-0 overflow-hidden pointer-events-none z-0">
-      {/* 1. Deep Radial Ambient Lighting (GPU-friendly gradients, no heavy blur filters) */}
+    <div className="absolute inset-0 overflow-hidden pointer-events-none z-0 [contain:layout_style_paint]">
+      {/* 1. Deep Radial Ambient Lighting (GPU-friendly gradients, fixed pixel offsets prevent CLS) */}
       <div
         className="absolute -top-32 left-1/2 -translate-x-1/2 w-[900px] h-[550px] opacity-75"
         style={{ background: 'radial-gradient(ellipse at center, rgba(18,100,255,0.22) 0%, rgba(0,200,255,0.08) 45%, transparent 72%)' }}
       />
       <div
-        className="absolute top-1/4 -right-24 w-[520px] h-[520px] opacity-65"
+        className="absolute top-36 -right-24 w-[520px] h-[520px] opacity-65"
         style={{ background: 'radial-gradient(circle at center, rgba(37,139,255,0.18) 0%, transparent 70%)' }}
       />
       <div
-        className="absolute top-1/3 -left-24 w-[460px] h-[460px] opacity-55"
+        className="absolute top-56 -left-24 w-[460px] h-[460px] opacity-55"
         style={{ background: 'radial-gradient(circle at center, rgba(0,200,255,0.14) 0%, transparent 70%)' }}
       />
 
