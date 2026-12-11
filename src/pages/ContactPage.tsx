@@ -680,17 +680,17 @@ export const ContactPage: React.FC = () => {
                   <Phone className="w-5 h-5 text-blue-400 flex-shrink-0 mt-0.5" />
                   <div>
                     <span className="text-slate-400 block mb-0.5">Direct Helpline:</span>
-                    <div className="flex flex-col gap-1">
+                    <div className="flex flex-col gap-1.5">
                       <a
                         href={`tel:${companyData.contact.phone}`}
-                        className="text-white hover:text-blue-300 font-semibold text-sm"
+                        className="inline-flex items-center min-h-[24px] text-white hover:text-blue-300 font-semibold text-sm"
                       >
                         {companyData.contact.displayPhone}
                       </a>
                       {companyData.contact.secondaryPhone && companyData.contact.secondaryDisplayPhone && (
                         <a
                           href={`tel:${companyData.contact.secondaryPhone}`}
-                          className="text-white hover:text-blue-300 font-semibold text-sm"
+                          className="inline-flex items-center min-h-[24px] text-white hover:text-blue-300 font-semibold text-sm"
                         >
                           {companyData.contact.secondaryDisplayPhone}
                         </a>

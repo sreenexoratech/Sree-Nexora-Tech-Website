@@ -137,7 +137,7 @@ export const Footer: React.FC = () => {
                 <li key={service.id}>
                   <Link
                     to={`/services/${service.slug}`}
-                    className="hover:text-[#00C8FF] transition-colors flex items-center gap-1.5 text-[#AAB7C8]"
+                    className="hover:text-[#00C8FF] transition-colors flex items-center gap-1.5 min-h-[24px] text-[#AAB7C8]"
                   >
                     <span className="w-1 h-1 rounded-full bg-[#00C8FF]" />
                     <span className="truncate">{service.title}</span>
@@ -175,25 +175,25 @@ export const Footer: React.FC = () => {
                 <Mail className="w-4 h-4 text-[#00C8FF] flex-shrink-0" />
                 <a
                   href={`mailto:${companyData.contact.email}`}
-                  className="hover:text-[#00C8FF] transition-colors break-all font-mono text-[11px] sm:text-xs text-[#F8FAFC]"
+                  className="inline-flex items-center min-h-[24px] hover:text-[#00C8FF] transition-colors break-all font-mono text-[11px] sm:text-xs text-[#F8FAFC]"
                 >
                   {companyData.contact.email}
                 </a>
               </div>
 
               <div className="flex items-start gap-2.5">
-                <Phone className="w-4 h-4 text-[#00C8FF] flex-shrink-0 mt-0.5" />
-                <div className="flex flex-col gap-1">
+                <Phone className="w-4 h-4 text-[#00C8FF] flex-shrink-0 mt-1" />
+                <div className="flex flex-col gap-1.5">
                   <a
                     href={`tel:${companyData.contact.phone}`}
-                    className="hover:text-[#00C8FF] transition-colors text-[#F8FAFC]"
+                    className="inline-flex items-center min-h-[24px] hover:text-[#00C8FF] transition-colors text-[#F8FAFC]"
                   >
                     {companyData.contact.displayPhone}
                   </a>
                   {companyData.contact.secondaryPhone && companyData.contact.secondaryDisplayPhone && (
                     <a
                       href={`tel:${companyData.contact.secondaryPhone}`}
-                      className="hover:text-[#00C8FF] transition-colors text-[#F8FAFC]"
+                      className="inline-flex items-center min-h-[24px] hover:text-[#00C8FF] transition-colors text-[#F8FAFC]"
                     >
                       {companyData.contact.secondaryDisplayPhone}
                     </a>

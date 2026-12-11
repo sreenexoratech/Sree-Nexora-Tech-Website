@@ -92,20 +92,20 @@ export const ContactCTA: React.FC<ContactCTAProps> = ({
 
               <div className="flex items-center justify-center gap-2 flex-wrap">
                 <PhoneCall className="w-3.5 h-3.5 text-[#00C8FF] flex-shrink-0" />
-                <span>
-                  Tamil Nadu Office:{' '}
+                <span className="inline-flex items-center flex-wrap justify-center gap-x-1.5">
+                  <span>Tamil Nadu Office:</span>
                   <a
                     href={`tel:${companyData.contact.phone}`}
-                    className="text-[#F8FAFC] hover:text-[#00C8FF] font-medium transition-colors"
+                    className="inline-flex items-center min-h-[24px] text-[#F8FAFC] hover:text-[#00C8FF] font-medium transition-colors"
                   >
                     {companyData.contact.displayPhone}
                   </a>
                   {companyData.contact.secondaryPhone && companyData.contact.secondaryDisplayPhone && (
                     <>
-                      <span className="text-slate-500 mx-1.5">/</span>
+                      <span className="text-slate-500" aria-hidden="true">/</span>
                       <a
                         href={`tel:${companyData.contact.secondaryPhone}`}
-                        className="text-[#F8FAFC] hover:text-[#00C8FF] font-medium transition-colors"
+                        className="inline-flex items-center min-h-[24px] text-[#F8FAFC] hover:text-[#00C8FF] font-medium transition-colors"
                       >
                         {companyData.contact.secondaryDisplayPhone}
                       </a>
