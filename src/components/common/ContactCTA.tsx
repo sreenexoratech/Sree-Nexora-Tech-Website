@@ -90,7 +90,7 @@ export const ContactCTA: React.FC<ContactCTAProps> = ({
                 </span>
               </div>
 
-              <div className="flex items-center justify-center gap-2">
+              <div className="flex items-center justify-center gap-2 flex-wrap">
                 <PhoneCall className="w-3.5 h-3.5 text-[#00C8FF] flex-shrink-0" />
                 <span>
                   Tamil Nadu Office:{' '}
@@ -100,6 +100,17 @@ export const ContactCTA: React.FC<ContactCTAProps> = ({
                   >
                     {companyData.contact.displayPhone}
                   </a>
+                  {companyData.contact.secondaryPhone && companyData.contact.secondaryDisplayPhone && (
+                    <>
+                      <span className="text-slate-500 mx-1.5">/</span>
+                      <a
+                        href={`tel:${companyData.contact.secondaryPhone}`}
+                        className="text-[#F8FAFC] hover:text-[#00C8FF] font-medium transition-colors"
+                      >
+                        {companyData.contact.secondaryDisplayPhone}
+                      </a>
+                    </>
+                  )}
                 </span>
               </div>
             </div>

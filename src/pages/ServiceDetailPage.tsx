@@ -170,9 +170,9 @@ export const ServiceDetailPage: React.FC = () => {
 
             {/* Right Quick Summary Card */}
             <div className="lg:col-span-4 p-6 rounded-2xl bg-slate-950/80 border border-slate-800">
-              <h3 className="text-xs font-mono font-bold tracking-wider text-slate-400 uppercase mb-4">
+              <h2 className="text-xs font-mono font-bold tracking-wider text-slate-400 uppercase mb-4">
                 SERVICE SPECIFICATION
-              </h3>
+              </h2>
               <div className="space-y-3.5 text-xs text-slate-300">
                 <div className="flex items-center justify-between pb-2 border-b border-slate-800/80">
                   <span className="text-slate-400">Target Region:</span>
@@ -219,7 +219,7 @@ export const ServiceDetailPage: React.FC = () => {
                   <Check className="w-4 h-4" />
                 </div>
                 <div>
-                  <h4 className="text-sm font-bold text-white mb-1">{feature}</h4>
+                  <h3 className="text-sm font-bold text-white mb-1">{feature}</h3>
                   <p className="text-xs text-slate-300">
                     Engineered to enterprise standards with strict type safety and uptime benchmarks.
                   </p>
@@ -252,7 +252,7 @@ export const ServiceDetailPage: React.FC = () => {
                 <div className="w-8 h-8 rounded-lg bg-emerald-950 border border-emerald-500/30 text-emerald-400 flex items-center justify-center font-bold text-xs mb-3 font-mono">
                   0{idx + 1}
                 </div>
-                <h4 className="text-base font-bold text-white mb-2">{benefit.title}</h4>
+                <h3 className="text-base font-bold text-white mb-2">{benefit.title}</h3>
                 <p className="text-xs text-slate-300 leading-relaxed">{benefit.description}</p>
               </div>
             ))}

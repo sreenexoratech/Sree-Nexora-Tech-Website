@@ -26,7 +26,7 @@ export const Footer: React.FC = () => {
   )}`;
 
   return (
-    <footer className="relative bg-[#03050A] border-t border-[#258BFF]/20 text-[#AAB7C8] pt-16 overflow-hidden">
+    <footer className="cv-auto relative bg-[#03050A] border-t border-[#258BFF]/20 text-[#AAB7C8] pt-16 overflow-hidden">
       {/* Background Ambient Glow */}
       <div className="absolute top-0 left-1/3 w-96 h-96 bg-[#1264FF]/10 rounded-full blur-[140px] pointer-events-none" />
       <div className="absolute bottom-0 right-1/4 w-80 h-80 bg-[#00C8FF]/10 rounded-full blur-[120px] pointer-events-none" />
@@ -57,9 +57,9 @@ export const Footer: React.FC = () => {
               COLUMN 2: QUICK LINKS
              ======================================================== */}
           <div className="lg:col-span-2 space-y-4">
-            <h4 className="text-sm font-bold text-white uppercase tracking-wider font-mono">
+            <h2 className="text-sm font-bold text-white uppercase tracking-wider font-mono">
               Quick Links
-            </h4>
+            </h2>
             <ul className="space-y-2.5 text-sm">
               <li>
                 <Link to="/" className="hover:text-[#00C8FF] transition-colors">
@@ -129,9 +129,9 @@ export const Footer: React.FC = () => {
               COLUMN 3: OUR SERVICES
              ======================================================== */}
           <div className="lg:col-span-3 space-y-4">
-            <h4 className="text-sm font-bold text-white uppercase tracking-wider font-mono">
+            <h2 className="text-sm font-bold text-white uppercase tracking-wider font-mono">
               Our Services
-            </h4>
+            </h2>
             <ul className="grid grid-cols-1 gap-2 text-xs">
               {servicesData.slice(0, 8).map((service) => (
                 <li key={service.id}>
@@ -157,9 +157,9 @@ export const Footer: React.FC = () => {
               COLUMN 4: CONTACT INFORMATION & WHATSAPP
              ======================================================== */}
           <div className="lg:col-span-3 space-y-4">
-            <h4 className="text-sm font-bold text-white uppercase tracking-wider font-mono">
+            <h2 className="text-sm font-bold text-white uppercase tracking-wider font-mono">
               Contact Information
-            </h4>
+            </h2>
             <div className="space-y-3.5 text-xs text-[#AAB7C8]">
               <div className="flex items-start gap-2.5">
                 <MapPin className="w-4 h-4 text-[#00C8FF] flex-shrink-0 mt-0.5" />
@@ -181,14 +181,24 @@ export const Footer: React.FC = () => {
                 </a>
               </div>
 
-              <div className="flex items-center gap-2.5">
-                <Phone className="w-4 h-4 text-[#00C8FF] flex-shrink-0" />
-                <a
-                  href={`tel:${companyData.contact.phone}`}
-                  className="hover:text-[#00C8FF] transition-colors text-[#F8FAFC]"
-                >
-                  {companyData.contact.displayPhone}
-                </a>
+              <div className="flex items-start gap-2.5">
+                <Phone className="w-4 h-4 text-[#00C8FF] flex-shrink-0 mt-0.5" />
+                <div className="flex flex-col gap-1">
+                  <a
+                    href={`tel:${companyData.contact.phone}`}
+                    className="hover:text-[#00C8FF] transition-colors text-[#F8FAFC]"
+                  >
+                    {companyData.contact.displayPhone}
+                  </a>
+                  {companyData.contact.secondaryPhone && companyData.contact.secondaryDisplayPhone && (
+                    <a
+                      href={`tel:${companyData.contact.secondaryPhone}`}
+                      className="hover:text-[#00C8FF] transition-colors text-[#F8FAFC]"
+                    >
+                      {companyData.contact.secondaryDisplayPhone}
+                    </a>
+                  )}
+                </div>
               </div>
 
               <div className="flex items-start gap-2.5">

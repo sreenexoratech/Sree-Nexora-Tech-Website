@@ -29,9 +29,9 @@ export const GoogleMapEmbed: React.FC<GoogleMapEmbedProps> = ({
           </div>
           <div className="min-w-0">
             <div className="flex items-center gap-2 flex-wrap">
-              <h4 className="text-sm sm:text-base font-bold text-white leading-tight truncate">
+              <h3 className="text-sm sm:text-base font-bold text-white leading-tight truncate">
                 {companyData.legalName}
-              </h4>
+              </h3>
               <span className="px-2 py-0.5 rounded-full bg-blue-950/90 border border-blue-500/40 text-[10px] font-mono text-blue-300 font-semibold tracking-wide uppercase">
                 Verified Office
               </span>

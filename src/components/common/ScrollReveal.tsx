@@ -1,5 +1,4 @@
-import React from 'react';
-import { m } from 'framer-motion';
+import React, { createContext, useContext, useEffect, useRef, useState } from 'react';
 
 interface ScrollRevealProps {
   children: React.ReactNode;
@@ -10,46 +9,85 @@ interface ScrollRevealProps {
   distance?: number;
 }
 
+const getHiddenTransform = (direction: ScrollRevealProps['direction'], distance: number) => {
+  switch (direction) {
+    case 'up':
+      return `translate3d(0, ${distance}px, 0)`;
+    case 'down':
+      return `translate3d(0, -${distance}px, 0)`;
+    case 'left':
+      return `translate3d(${distance}px, 0, 0)`;
+    case 'right':
+      return `translate3d(-${distance}px, 0, 0)`;
+    case 'none':
+    default:
+      return 'translate3d(0, 0, 0)';
+  }
+};
+
+const prefersReducedMotion = () =>
+  typeof window !== 'undefined' &&
+  window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
+
 export const ScrollReveal: React.FC<ScrollRevealProps> = ({
   children,
   className = '',
   delay = 0,
   direction = 'up',
-  duration = 0.55,
-  distance = 24
+  duration = 0.5,
+  distance = 20
 }) => {
-  const getInitialPosition = () => {
-    switch (direction) {
-      case 'up':
-        return { opacity: 0, y: distance };
-      case 'down':
-        return { opacity: 0, y: -distance };
-      case 'left':
-        return { opacity: 0, x: distance };
-      case 'right':
-        return { opacity: 0, x: -distance };
-      case 'none':
-      default:
-        return { opacity: 0 };
+  const ref = useRef<HTMLDivElement | null>(null);
+  const [isVisible, setIsVisible] = useState(() => prefersReducedMotion());
+
+  useEffect(() => {
+    if (isVisible) return;
+    const node = ref.current;
+    if (!node || typeof IntersectionObserver === 'undefined') {
+      setIsVisible(true);
+      return;
     }
-  };
+
+    const observer = new IntersectionObserver(
+      (entries) => {
+        if (entries[0]?.isIntersecting) {
+          setIsVisible(true);
+          observer.disconnect();
+        }
+      },
+      { rootMargin: '0px 0px -30px 0px', threshold: 0.01 }
+    );
+
+    observer.observe(node);
+    return () => observer.disconnect();
+  }, [isVisible]);
 
   return (
-    <m.div
-      initial={getInitialPosition()}
-      whileInView={{ opacity: 1, x: 0, y: 0 }}
-      viewport={{ once: true, margin: '-40px' }}
-      transition={{
-        duration,
-        delay,
-        ease: [0.22, 1, 0.36, 1]
-      }}
+    <div
+      ref={ref}
       className={className}
+      style={{
+        opacity: isVisible ? 1 : 0,
+        transform: isVisible ? 'translate3d(0, 0, 0)' : getHiddenTransform(direction, distance),
+        transition: `opacity ${duration}s cubic-bezier(0.22, 1, 0.36, 1) ${delay}s, transform ${duration}s cubic-bezier(0.22, 1, 0.36, 1) ${delay}s`
+      }}
     >
       {children}
-    </m.div>
+    </div>
   );
 };
+
+interface StaggerContextValue {
+  isVisible: boolean;
+  staggerDelay: number;
+  delayChildren: number;
+}
+
+const StaggerContext = createContext<StaggerContextValue>({
+  isVisible: true,
+  staggerDelay: 0.06,
+  delayChildren: 0.04
+});
 
 interface StaggerContainerProps {
   children: React.ReactNode;
@@ -61,27 +99,40 @@ interface StaggerContainerProps {
 export const StaggerContainer: React.FC<StaggerContainerProps> = ({
   children,
   className = '',
-  staggerDelay = 0.08,
-  delayChildren = 0.05
+  staggerDelay = 0.06,
+  delayChildren = 0.04
 }) => {
-  return (
-    <m.div
-      initial="hidden"
-      whileInView="visible"
-      viewport={{ once: true, margin: '-50px' }}
-      variants={{
-        hidden: {},
-        visible: {
-          transition: {
-            staggerChildren: staggerDelay,
-            delayChildren
-          }
+  const ref = useRef<HTMLDivElement | null>(null);
+  const [isVisible, setIsVisible] = useState(() => prefersReducedMotion());
+
+  useEffect(() => {
+    if (isVisible) return;
+    const node = ref.current;
+    if (!node || typeof IntersectionObserver === 'undefined') {
+      setIsVisible(true);
+      return;
+    }
+
+    const observer = new IntersectionObserver(
+      (entries) => {
+        if (entries[0]?.isIntersecting) {
+          setIsVisible(true);
+          observer.disconnect();
         }
-      }}
-      className={className}
-    >
-      {children}
-    </m.div>
+      },
+      { rootMargin: '0px 0px -40px 0px', threshold: 0.01 }
+    );
+
+    observer.observe(node);
+    return () => observer.disconnect();
+  }, [isVisible]);
+
+  return (
+    <StaggerContext.Provider value={{ isVisible, staggerDelay, delayChildren }}>
+      <div ref={ref} className={className}>
+        {children}
+      </div>
+    </StaggerContext.Provider>
   );
 };
 
@@ -94,25 +145,21 @@ interface StaggerItemProps {
 export const StaggerItem: React.FC<StaggerItemProps> = ({
   children,
   className = '',
-  yOffset = 20
+  yOffset = 18
 }) => {
+  const { isVisible } = useContext(StaggerContext);
+
   return (
-    <m.div
-      variants={{
-        hidden: { opacity: 0, y: yOffset },
-        visible: {
-          opacity: 1,
-          y: 0,
-          transition: {
-            duration: 0.5,
-            ease: [0.22, 1, 0.36, 1]
-          }
-        }
-      }}
+    <div
       className={className}
+      style={{
+        opacity: isVisible ? 1 : 0,
+        transform: isVisible ? 'translate3d(0, 0, 0)' : `translate3d(0, ${yOffset}px, 0)`,
+        transition: 'opacity 0.45s cubic-bezier(0.22, 1, 0.36, 1), transform 0.45s cubic-bezier(0.22, 1, 0.36, 1)'
+      }}
     >
       {children}
-    </m.div>
+    </div>
   );
 };
 
@@ -120,14 +167,5 @@ export const PageTransition: React.FC<{ children: React.ReactNode; className?: s
   children,
   className = ''
 }) => {
-  return (
-    <m.div
-      initial={{ opacity: 0.99, y: 6 }}
-      animate={{ opacity: 1, y: 0 }}
-      transition={{ duration: 0.25, ease: [0.22, 1, 0.36, 1] }}
-      className={className}
-    >
-      {children}
-    </m.div>
-  );
+  return <div className={className}>{children}</div>;
 };

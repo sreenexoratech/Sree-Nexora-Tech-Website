@@ -1,11 +1,10 @@
 import { Suspense, lazy } from 'react';
 import { BrowserRouter, Routes, Route, Navigate } from 'react-router-dom';
-import { LazyMotion, domAnimation } from 'framer-motion';
 import { RootLayout } from './layouts/RootLayout';
 import { PageLoader } from './components/common/PageLoader';
+import { HomePage } from './pages/HomePage';
 
-// Code Splitting with React.lazy for optimal performance and chunk minimization
-const HomePage = lazy(() => import('./pages/HomePage').then(m => ({ default: m.HomePage })));
+// Code Splitting with React.lazy for secondary routes
 const AboutPage = lazy(() => import('./pages/AboutPage').then(m => ({ default: m.AboutPage })));
 const ServicesPage = lazy(() => import('./pages/ServicesPage').then(m => ({ default: m.ServicesPage })));
 const ServiceDetailPage = lazy(() => import('./pages/ServiceDetailPage').then(m => ({ default: m.ServiceDetailPage })));
@@ -19,18 +18,10 @@ const NotFoundPage = lazy(() => import('./pages/NotFoundPage').then(m => ({ defa
 
 export function App() {
   return (
-    <LazyMotion features={domAnimation}>
-      <BrowserRouter>
+    <BrowserRouter>
       <Routes>
         <Route path="/" element={<RootLayout />}>
-          <Route
-            index
-            element={
-              <Suspense fallback={<PageLoader />}>
-                <HomePage />
-              </Suspense>
-            }
-          />
+          <Route index element={<HomePage />} />
           <Route
             path="about"
             element={
@@ -123,8 +114,7 @@ export function App() {
           <Route path="*" element={<Navigate to="/404" replace />} />
         </Route>
       </Routes>
-      </BrowserRouter>
-    </LazyMotion>
+    </BrowserRouter>
   );
 }
 

@@ -238,7 +238,7 @@ export const HomePage: React.FC = () => {
       {/* ========================================================
           CORE SERVICES SECTION (10 SERVICES)
          ======================================================== */}
-      <section id="services" className="relative py-16 sm:py-24 bg-[#070D18]/50 border-t border-[#0A1424]">
+      <section id="services" className="cv-auto relative py-16 sm:py-24 bg-[#070D18]/50 border-t border-[#0A1424]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <ScrollReveal direction="up">
             <SectionHeading
@@ -275,7 +275,7 @@ export const HomePage: React.FC = () => {
       {/* ========================================================
           FEATURED SOFTWARE PRODUCTS SECTION (6 CATEGORIES)
          ======================================================== */}
-      <section id="products" className="relative py-16 sm:py-24 bg-[#03050A] border-t border-[#0A1424]">
+      <section id="products" className="cv-auto relative py-16 sm:py-24 bg-[#03050A] border-t border-[#0A1424]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <ScrollReveal direction="up">
             <SectionHeading
@@ -315,7 +315,7 @@ export const HomePage: React.FC = () => {
       {/* ========================================================
           ENTERPRISE TECHNOLOGY STACK
          ======================================================== */}
-      <section className="relative py-16 sm:py-24 border-t border-[#0A1424] bg-[#070D18]/40">
+      <section className="cv-auto relative py-16 sm:py-24 border-t border-[#0A1424] bg-[#070D18]/40">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <ScrollReveal direction="up">
             <SectionHeading
@@ -363,7 +363,7 @@ export const HomePage: React.FC = () => {
       {/* ========================================================
           PROJECTS / PORTFOLIO SHOWCASE SECTION
          ======================================================== */}
-      <section id="portfolio" className="relative py-16 sm:py-24 border-t border-[#0A1424] bg-[#03050A]">
+      <section id="portfolio" className="cv-auto relative py-16 sm:py-24 border-t border-[#0A1424] bg-[#03050A]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <ScrollReveal direction="up">
             <SectionHeading
@@ -418,10 +418,11 @@ export const HomePage: React.FC = () => {
                     </div>
 
                     <Button
-                      href="/contact"
+                      href={`/contact?service=${encodeURIComponent(project.category)}`}
                       variant="outline"
                       size="sm"
                       className="w-full text-xs"
+                      aria-label={`Request similar architecture for ${project.title}`}
                       rightIcon={<ExternalLink className="w-3.5 h-3.5" />}
                     >
                       Request Similar Architecture
@@ -437,7 +438,7 @@ export const HomePage: React.FC = () => {
       {/* ========================================================
           WHY CHOOSE NEXORA TECH (ADVANTAGE SECTION)
          ======================================================== */}
-      <section className="relative py-16 sm:py-24 border-t border-[#0A1424] bg-[#070D18]/50">
+      <section className="cv-auto relative py-16 sm:py-24 border-t border-[#0A1424] bg-[#070D18]/50">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <ScrollReveal direction="up">
             <SectionHeading

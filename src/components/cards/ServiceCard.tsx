@@ -130,6 +130,7 @@ export const ServiceCard: React.FC<ServiceCardProps> = ({
           variant="outline"
           size="sm"
           className="text-xs flex-1"
+          aria-label={`View details for ${service.title}`}
           rightIcon={<ArrowRight className="w-3.5 h-3.5" />}
         >
           View Details
@@ -140,6 +141,7 @@ export const ServiceCard: React.FC<ServiceCardProps> = ({
           variant="secondary"
           size="sm"
           className="text-xs"
+          aria-label={`Enquire about ${service.title}`}
           leftIcon={<MessageSquare className="w-3.5 h-3.5 text-[#00C8FF]" />}
         >
           Enquire

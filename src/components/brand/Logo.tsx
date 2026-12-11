@@ -21,14 +21,19 @@ export const Logo: React.FC<LogoProps> = ({
 
         {/* Light Circular Contrast Badge Container */}
         <div className="relative w-9 h-9 sm:w-11 sm:h-11 md:w-12 md:h-12 rounded-full p-0.5 sm:p-1 bg-gradient-to-br from-white via-[#F8FAFC] to-[#E2E8F0] border-2 border-[#00C8FF] shadow-[0_0_22px_rgba(0,200,255,0.45)] ring-1 ring-white/90 flex items-center justify-center overflow-hidden group-hover:scale-105 group-hover:shadow-[0_0_32px_rgba(0,200,255,0.75)] transition-all duration-300">
-          <img
-            src="/brand-logo.png"
-            alt="Sree Nexora Tech Logo"
-            className="w-full h-full object-contain filter drop-shadow-[0_1px_3px_rgba(0,0,0,0.2)]"
-            width="48"
-            height="48"
-            loading="eager"
-          />
+          <picture className="w-full h-full flex items-center justify-center">
+            <source srcSet="/brand-logo-96.webp" type="image/webp" />
+            <img
+              src="/brand-logo-96.png"
+              alt="Sree Nexora Tech Logo"
+              className="w-full h-full object-contain filter drop-shadow-[0_1px_3px_rgba(0,0,0,0.2)]"
+              width="48"
+              height="48"
+              loading="eager"
+              decoding="async"
+              fetchPriority="high"
+            />
+          </picture>
         </div>
       </div>
 

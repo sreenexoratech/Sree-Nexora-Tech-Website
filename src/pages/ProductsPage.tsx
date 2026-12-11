@@ -6,7 +6,6 @@ import { TechBackground } from '../components/common/TechBackground';
 import { productsData, productCategories } from '../data/products';
 import { SEOHead } from '../components/common/SEOHead';
 import { getBreadcrumbSchema, getOrganizationSchema } from '../lib/schema';
-import { m } from 'framer-motion';
 import { ScrollReveal } from '../components/common/ScrollReveal';
 import type { ProductItem } from '../types';
 import {
@@ -131,22 +130,13 @@ export const ProductsPage: React.FC = () => {
           </div>
         ) : (
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-            {filteredProducts.map((product, index) => (
-              <m.div
-                key={product.id}
-                initial={{ opacity: 0, y: 16 }}
-                animate={{ opacity: 1, y: 0 }}
-                transition={{
-                  duration: 0.35,
-                  delay: Math.min(index * 0.05, 0.25),
-                  ease: [0.22, 1, 0.36, 1]
-                }}
-              >
+            {filteredProducts.map((product) => (
+              <div key={product.id}>
                 <ProductCard
                   product={product}
                   onRequestDemo={handleOpenDemoModal}
                 />
-              </m.div>
+              </div>
             ))}
           </div>
         )}
@@ -159,9 +149,9 @@ export const ProductsPage: React.FC = () => {
             <span className="text-xs font-mono font-bold tracking-wider text-[#00C8FF] uppercase">
               ENTERPRISE-GRADE FOUNDATION
             </span>
-            <h3 className="text-2xl sm:text-3xl font-extrabold text-[#F8FAFC] mt-1">
+            <h2 className="text-2xl sm:text-3xl font-extrabold text-[#F8FAFC] mt-1">
               Architecture Pillars Built into Every Nexora Product
-            </h3>
+            </h2>
           </div>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 text-xs text-[#AAB7C8]">

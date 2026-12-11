@@ -15,7 +15,7 @@ export const FAQSection: React.FC<{ className?: string }> = ({ className = '' })
   return (
     <section
       id="faq"
-      className={cn('relative py-16 sm:py-24 border-t border-[#0A1424] bg-[#03050A]', className)}
+      className={cn('cv-auto relative py-16 sm:py-24 border-t border-[#0A1424] bg-[#03050A]', className)}
       itemScope
       itemType="https://schema.org/FAQPage"
     >

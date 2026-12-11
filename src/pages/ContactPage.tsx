@@ -273,9 +273,9 @@ export const ContactPage: React.FC = () => {
                 <span className="text-xs font-mono font-bold tracking-wider text-[#00C8FF] uppercase block mb-1">
                   DIRECT CONSULTATION INQUIRY
                 </span>
-                <h3 className="text-xl sm:text-2xl font-bold text-white">
+                <h2 className="text-xl sm:text-2xl font-bold text-white">
                   Send a Direct Project Brief
-                </h3>
+                </h2>
                 <p className="text-xs text-[#AAB7C8] mt-1 leading-relaxed">
                   Fill in your project requirements below to submit directly to our engineering desk at{' '}
                   <a
@@ -299,9 +299,9 @@ export const ContactPage: React.FC = () => {
                       <span className="px-2 py-0.5 rounded-full bg-emerald-900/70 border border-emerald-500/40 text-[10px] font-mono text-emerald-300 font-bold tracking-wide uppercase inline-block">
                         DIRECT BRIEF PREPARED
                       </span>
-                      <h4 className="text-base sm:text-xl font-bold text-white mt-1 leading-snug">
+                      <h3 className="text-base sm:text-xl font-bold text-white mt-1 leading-snug">
                         Project Brief Dispatched to Engineering Desk
-                      </h4>
+                      </h3>
                       <div className="mt-2 text-xs text-slate-300 flex flex-col sm:flex-row sm:items-center gap-1 sm:gap-2">
                         <span className="text-slate-400 flex-shrink-0">Target Destination:</span>
                         <a
@@ -625,7 +625,7 @@ export const ContactPage: React.FC = () => {
                 <Calendar className="w-3.5 h-3.5" />
                 <span>DIRECT APPOINTMENT</span>
               </div>
-              <h3 className="text-xl font-bold text-white mb-2">Book an Executive Discovery Call</h3>
+              <h2 className="text-xl font-bold text-white mb-2">Book an Executive Discovery Call</h2>
               <p className="text-xs text-slate-300 leading-relaxed mb-5">
                 Prefer an in-depth conversation? Schedule a dedicated 30-minute discovery call with our
                 systems architect.
@@ -644,10 +644,10 @@ export const ContactPage: React.FC = () => {
 
             {/* Verified Company Information */}
             <div className="p-7 rounded-3xl bg-slate-900/80 border border-slate-800 backdrop-blur-xl space-y-6">
-              <h3 className="text-base font-bold text-white border-b border-slate-800 pb-3 flex items-center justify-between">
+              <h2 className="text-base font-bold text-white border-b border-slate-800 pb-3 flex items-center justify-between">
                 <span>Corporate Contact</span>
                 <span className="text-[10px] font-mono text-blue-400">VERIFIED HQ</span>
-              </h3>
+              </h2>
 
               <div className="space-y-4 text-xs text-slate-300">
                 <div className="flex items-start gap-3">
@@ -680,12 +680,22 @@ export const ContactPage: React.FC = () => {
                   <Phone className="w-5 h-5 text-blue-400 flex-shrink-0 mt-0.5" />
                   <div>
                     <span className="text-slate-400 block mb-0.5">Direct Helpline:</span>
-                    <a
-                      href={`tel:${companyData.contact.phone}`}
-                      className="text-white hover:text-blue-300 font-semibold text-sm"
-                    >
-                      {companyData.contact.displayPhone}
-                    </a>
+                    <div className="flex flex-col gap-1">
+                      <a
+                        href={`tel:${companyData.contact.phone}`}
+                        className="text-white hover:text-blue-300 font-semibold text-sm"
+                      >
+                        {companyData.contact.displayPhone}
+                      </a>
+                      {companyData.contact.secondaryPhone && companyData.contact.secondaryDisplayPhone && (
+                        <a
+                          href={`tel:${companyData.contact.secondaryPhone}`}
+                          className="text-white hover:text-blue-300 font-semibold text-sm"
+                        >
+                          {companyData.contact.secondaryDisplayPhone}
+                        </a>
+                      )}
+                    </div>
                   </div>
                 </div>
 
@@ -714,7 +724,7 @@ export const ContactPage: React.FC = () => {
                   <MessageSquare className="w-5 h-5 fill-white stroke-none" />
                 </div>
                 <div>
-                  <h4 className="text-sm font-bold text-white">Direct WhatsApp Desk</h4>
+                  <h3 className="text-sm font-bold text-white">Direct WhatsApp Desk</h3>
                   <p className="text-xs text-emerald-400">{companyData.contact.whatsappDisplay}</p>
                 </div>
               </div>

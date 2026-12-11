@@ -53,7 +53,7 @@ export const Button = React.forwardRef<HTMLButtonElement, ButtonProps>(
       glow:
         'bg-gradient-to-r from-[#1264FF] via-[#258BFF] to-[#00C8FF] text-white font-extrabold shadow-[0_0_25px_rgba(0,200,255,0.45)] hover:shadow-[0_0_40px_rgba(37,139,255,0.7)] hover:scale-[1.02] border border-[#F8FAFC]/30',
       whatsapp:
-        'bg-[#25D366] hover:bg-[#20bd5a] text-white shadow-lg shadow-[#25D366]/30 hover:shadow-[#25D366]/50'
+        'bg-[#15803D] hover:bg-[#166534] text-white border border-emerald-400/35 shadow-lg shadow-emerald-950/50 hover:shadow-emerald-800/60'
     };
 
     const combinedClassName = cn(
@@ -74,12 +74,16 @@ export const Button = React.forwardRef<HTMLButtonElement, ButtonProps>(
     );
 
     if (href) {
+      const linkAriaLabel = props['aria-label'];
+      const linkTitle = props.title;
       if (isExternal) {
         return (
           <a
             href={href}
             target="_blank"
             rel="noopener noreferrer"
+            aria-label={linkAriaLabel}
+            title={linkTitle}
             className={combinedClassName}
           >
             {innerContent}
@@ -87,7 +91,12 @@ export const Button = React.forwardRef<HTMLButtonElement, ButtonProps>(
         );
       }
       return (
-        <Link to={href} className={combinedClassName}>
+        <Link
+          to={href}
+          aria-label={linkAriaLabel}
+          title={linkTitle}
+          className={combinedClassName}
+        >
           {innerContent}
         </Link>
       );

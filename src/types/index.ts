@@ -96,6 +96,8 @@ export interface CompanyInfo {
     salesEmail: string;
     phone: string;
     displayPhone: string;
+    secondaryPhone?: string;
+    secondaryDisplayPhone?: string;
     whatsappNumber: string;
     whatsappDisplay: string;
     workingHours: string;

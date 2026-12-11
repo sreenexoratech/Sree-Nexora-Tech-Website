@@ -78,10 +78,10 @@ export const BookCallPage: React.FC = () => {
           {/* Left Column: Agenda & Value Props */}
           <ScrollReveal direction="up" delay={0.08} className="lg:col-span-5 space-y-6">
             <div className="p-8 rounded-[20px] bg-[#070D18]/90 border border-[#258BFF]/25 backdrop-blur-xl space-y-6 shadow-[0_12px_35px_rgba(3,5,10,0.85)]">
-              <h3 className="text-lg font-bold text-white border-b border-[#0A1424] pb-3 flex items-center gap-2">
+              <h2 className="text-lg font-bold text-white border-b border-[#0A1424] pb-3 flex items-center gap-2">
                 <Clock className="w-4 h-4 text-[#00C8FF]" />
                 <span>What Happens on This Call?</span>
-              </h3>
+              </h2>
 
               <div className="space-y-4 text-xs text-[#AAB7C8]">
                 <div className="flex items-start gap-3">
@@ -171,7 +171,7 @@ export const BookCallPage: React.FC = () => {
                   <div className="w-16 h-16 rounded-full bg-emerald-950 border border-emerald-500/40 text-emerald-400 flex items-center justify-center mx-auto">
                     <CheckCircle2 className="w-8 h-8" />
                   </div>
-                  <h3 className="text-2xl font-bold text-white">Call Scheduled Successfully</h3>
+                  <h2 className="text-2xl font-bold text-white">Call Scheduled Successfully</h2>
                   <p className="text-sm text-slate-300 max-w-md mx-auto leading-relaxed">
                     Thank you, <strong className="text-white">{formData.name}</strong>. We have registered your session
                     for <strong className="text-blue-400">{formData.date}</strong> at <strong className="text-blue-400">{selectedTimeSlot}</strong>.

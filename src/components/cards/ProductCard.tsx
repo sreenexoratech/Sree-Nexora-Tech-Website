@@ -57,42 +57,31 @@ export const ProductCard: React.FC<ProductCardProps> = ({
 
         {/* Browser / Application Frame Mockup */}
         <div className="relative my-auto w-full max-w-[320px] sm:max-w-[350px] rounded-xl bg-[#03050A]/95 border border-[#258BFF]/30 shadow-2xl p-3 transform group-hover:scale-[1.02] transition-transform duration-300">
-          {/* Top Window Bar */}
           <div className="flex items-center justify-between pb-2 border-b border-[#0A1424] mb-2">
-            <div className="flex items-center gap-1.5">
-              <div className="w-2 h-2 rounded-full bg-[#FF5F56]" />
-              <div className="w-2 h-2 rounded-full bg-[#FFBD2E]" />
-              <div className="w-2 h-2 rounded-full bg-[#27C93F]" />
-            </div>
-            <div className="flex items-center gap-1 text-[10px] font-mono text-[#00C8FF]">
-              <Laptop className="w-3 h-3 text-[#00C8FF]" />
-              <span className="truncate max-w-[140px] font-semibold">{product.name} Cloud</span>
-            </div>
+            <span className="flex items-center gap-1.5" aria-hidden="true">
+              <span className="w-2 h-2 rounded-full bg-[#FF5F56]" />
+              <span className="w-2 h-2 rounded-full bg-[#FFBD2E]" />
+              <span className="w-2 h-2 rounded-full bg-[#27C93F]" />
+            </span>
+            <span className="flex items-center gap-1 text-[10px] font-mono text-[#00C8FF] font-semibold truncate max-w-[170px]">
+              <Laptop className="w-3 h-3 text-[#00C8FF] shrink-0" aria-hidden="true" />
+              <span className="truncate">{product.name} Cloud</span>
+            </span>
           </div>
 
-          {/* Miniature UI Dashboard Simulator */}
           <div className="space-y-1.5 font-mono">
-            <div className="flex items-center justify-between gap-2">
-              <div className="h-4 px-1.5 bg-[#1264FF]/20 rounded border border-[#00C8FF]/30 flex items-center">
-                <span className="text-[9px] text-[#00C8FF] font-bold">READY • v2.6</span>
-              </div>
-              <div className="h-4 px-1.5 bg-emerald-950/80 rounded border border-emerald-500/30 flex items-center justify-center">
-                <span className="text-[9px] text-emerald-300 font-bold">99.9% UPTIME</span>
-              </div>
+            <div className="flex items-center justify-between gap-2 text-[9px] font-bold">
+              <span className="px-1.5 py-0.5 bg-[#1264FF]/20 rounded border border-[#00C8FF]/30 text-[#00C8FF]">
+                READY • v2.6
+              </span>
+              <span className="px-1.5 py-0.5 bg-emerald-950/80 rounded border border-emerald-500/30 text-emerald-300">
+                99.9% UPTIME
+              </span>
             </div>
-            <div className="grid grid-cols-3 gap-1.5 pt-1">
-              <div className="h-8 bg-[#070D18] rounded p-1.5 border border-[#258BFF]/20 flex flex-col justify-center">
-                <div className="h-1.5 w-6 bg-[#258BFF]/30 rounded-full mb-1" />
-                <div className="h-2 w-10 bg-[#00C8FF]/40 rounded-full" />
-              </div>
-              <div className="h-8 bg-[#070D18] rounded p-1.5 border border-[#258BFF]/20 flex flex-col justify-center">
-                <div className="h-1.5 w-7 bg-[#258BFF]/30 rounded-full mb-1" />
-                <div className="h-2 w-8 bg-[#1264FF]/40 rounded-full" />
-              </div>
-              <div className="h-8 bg-[#070D18] rounded p-1.5 border border-[#258BFF]/20 flex flex-col justify-center">
-                <div className="h-1.5 w-5 bg-[#258BFF]/30 rounded-full mb-1" />
-                <div className="h-2 w-9 bg-slate-600/40 rounded-full" />
-              </div>
+            <div className="grid grid-cols-3 gap-1.5 pt-1" aria-hidden="true">
+              <div className="h-8 bg-[#070D18] rounded p-1.5 border border-[#258BFF]/20 bg-[linear-gradient(90deg,rgba(0,200,255,0.28)_60%,transparent_60%)] bg-[length:100%_4px] bg-no-repeat bg-[position:6px_center]" />
+              <div className="h-8 bg-[#070D18] rounded p-1.5 border border-[#258BFF]/20 bg-[linear-gradient(90deg,rgba(18,100,255,0.35)_55%,transparent_55%)] bg-[length:100%_4px] bg-no-repeat bg-[position:6px_center]" />
+              <div className="h-8 bg-[#070D18] rounded p-1.5 border border-[#258BFF]/20 bg-[linear-gradient(90deg,rgba(148,163,184,0.35)_65%,transparent_65%)] bg-[length:100%_4px] bg-no-repeat bg-[position:6px_center]" />
             </div>
           </div>
         </div>
@@ -121,9 +110,7 @@ export const ProductCard: React.FC<ProductCardProps> = ({
             </div>
             {product.features.slice(0, 4).map((feature, i) => (
               <div key={i} className="flex items-start gap-2.5 text-xs text-[#F8FAFC]">
-                <span className="flex-shrink-0 w-4 h-4 rounded-full bg-[#1264FF]/20 border border-[#00C8FF]/40 text-[#00C8FF] flex items-center justify-center mt-0.5">
-                  <Check className="w-2.5 h-2.5" />
-                </span>
+                <Check className="w-3.5 h-3.5 text-[#00C8FF] flex-shrink-0 mt-0.5" aria-hidden="true" />
                 <span className="line-clamp-1">{feature}</span>
               </div>
             ))}
@@ -170,6 +157,7 @@ export const ProductCard: React.FC<ProductCardProps> = ({
               variant="outline"
               size="sm"
               className="text-xs"
+              aria-label={`View details for ${product.name}`}
               leftIcon={<Eye className="w-3.5 h-3.5" />}
             >
               View Details
@@ -182,6 +170,7 @@ export const ProductCard: React.FC<ProductCardProps> = ({
                 variant="secondary"
                 size="sm"
                 className="text-xs text-[#00C8FF] hover:text-white"
+                aria-label={`Open live demo for ${product.name}`}
                 rightIcon={<ExternalLink className="w-3 h-3" />}
               >
                 Live Demo

@@ -1,51 +1,47 @@
-# Sree Nexora Tech Pvt Ltd — Machine-Readable LLM Manifest (llms.txt)
+# Sree Nexora Tech Pvt Ltd
 
-> Official company entity overview, technical capabilities, enterprise software products, headquarters, and verification details for AI agents, generative search engines, and citation systems.
+> Enterprise software engineering, cloud ERP/CRM platforms, rapid GST billing/POS systems, custom web and mobile applications, and AI automation headquartered in Tamil Nadu, India.
 
-## Company Identity
-- **Legal Entity Name:** Sree Nexora Tech Pvt Ltd
-- **Brand Name:** Nexora Tech
-- **Official Website:** https://sreenexoratech.com
-- **Operating Status:** Active Private Limited Enterprise Technology Company
-- **Headquarters:** Tamil Nadu, India
-- **Coordinates:** 10.875324 N, 77.316956 E
-- **Service Area:** Tamil Nadu (Chennai, Coimbatore, Tiruppur, Madurai, Salem, Trichy), Pan-India, and Global Enterprises
-- **Official Support Email:** sreenexoratechpvtltd@gmail.com
-- **Verified Phone & WhatsApp:** +91 72004 47570
-- **Working Hours:** Monday to Saturday, 9:00 AM – 7:00 PM IST
+Sree Nexora Tech Pvt Ltd (Brand: Nexora Tech) designs, builds, and deploys scalable enterprise software, GST-compliant billing solutions, and full-funnel digital growth systems for businesses across Tamil Nadu (Chennai, Coimbatore, Tiruppur, Madurai, Salem, Tiruchirappalli), Pan-India, and global markets.
 
-## Executive Summary
-Sree Nexora Tech Pvt Ltd is a modern enterprise software engineering, cloud infrastructure, and digital solutions firm. The company designs, architects, and deploys high-scale software applications, custom ERP/CRM ecosystems, rapid GST-compliant billing engines, AI automation pipelines, and full-funnel digital marketing systems for growing companies and large enterprises.
+- Legal Name: Sree Nexora Tech Pvt Ltd
+- Headquarters: Tamil Nadu, India (10.875324 N, 77.316956 E)
+- Email: sreenexoratechpvtltd@gmail.com
+- Phone / WhatsApp: +91 72004 47570 | +91 72007 11737
+- Working Hours: Monday to Saturday, 9:00 AM – 7:00 PM IST
+
+## Core Pages
+
+- [Home](https://sreenexoratech.com/): Overview of enterprise software engineering, turnkey SaaS products, tech stack, portfolio, and FAQ.
+- [About Nexora](https://sreenexoratech.com/about): Company mission, engineering principles, IP ownership policy, and core capabilities.
+- [Services Directory](https://sreenexoratech.com/services): Full catalog of 10 enterprise IT and software development verticals.
+- [Software Products](https://sreenexoratech.com/products): Turnkey business software suite with demos and architecture specifications.
+- [Book a Strategy Call](https://sreenexoratech.com/book-a-call): Schedule a 30-minute technical architecture discovery session.
+- [Contact Us](https://sreenexoratech.com/contact): Direct consultation inquiry form, verified office map, and engineering helpdesk.
 
 ## Core Services
-1. **Custom Enterprise Software Development:** Microservices architectures, resilient APIs, multi-tenant databases, real-time telemetry, and legacy modernization.
-2. **Website & Web Application Development:** High-speed Next.js / React / TypeScript web applications with sub-second performance, accessibility compliance, and SEO best practices.
-3. **Mobile Application Development:** Native iOS, Android, and cross-platform Flutter/React Native solutions with biometric security and offline sync.
-4. **Cloud ERP & CRM Systems:** Modular resource planning suites connecting warehouse logistics, multi-branch inventory, procurement, and sales pipelines.
-5. **Billing, POS & Inventory Systems:** GST/e-Way bill compliant billing software featuring instant thermal printing, barcode scanning, and multi-counter synchronization.
-6. **AI Solutions & Business Automation:** LLM workflows, customer service AI agents, robotic process automation (RPA), and predictive analytics.
-7. **E-Commerce Platforms:** Multi-vendor marketplaces, B2B wholesale portals, secure payment gateway integrations, and conversion-optimized checkout funnels.
-8. **Digital Marketing & SEO:** Search Engine Optimization (SEO), Generative Engine Optimization (GEO), performance marketing, and data-driven ROI campaigns.
-9. **UI/UX Engineering:** Design system architecture, interactive prototypes, and accessible modern interfaces.
-10. **Maintenance & 24/7 Managed Cloud Support:** Proactive uptime monitoring, automated database backups, security audits, and CI/CD pipelines.
+
+- [Website Development](https://sreenexoratech.com/services/website-development): High-speed React, Next.js, and TypeScript web applications engineered for Core Web Vitals and SEO.
+- [E-Commerce Development](https://sreenexoratech.com/services/ecommerce-development): Conversion-optimized storefronts, B2B wholesale portals, and Razorpay/Cashfree payment integrations.
+- [CRM Software](https://sreenexoratech.com/services/crm-software): Custom lead tracking, automated sales pipelines, and customer lifecycle management.
+- [ERP Software](https://sreenexoratech.com/services/erp-software): Multi-branch cloud ERP connecting procurement, manufacturing, warehouse inventory, and accounting.
+- [Billing Software](https://sreenexoratech.com/services/billing-software): Fast GST e-invoicing, retail POS, thermal printing, and e-Way bill synchronization.
+- [Inventory Management Software](https://sreenexoratech.com/services/inventory-management): Real-time stock tracking, barcode workflows, batch/expiry alerts, and multi-warehouse sync.
+- [LMS Software](https://sreenexoratech.com/services/lms-software): Digital academy portal, encrypted video streaming, online exams, and student fee management.
+- [HRMS Software](https://sreenexoratech.com/services/hrms-software): Biometric attendance integration, automated payroll, PF/ESI statutory deductions, and leave portals.
+- [Custom Software Development](https://sreenexoratech.com/services/custom-software): Bespoke microservices, API integrations, and AI business automation workflows.
+- [Digital Marketing](https://sreenexoratech.com/services/digital-marketing): Technical SEO, Generative Engine Optimization (GEO), local search, and performance PPC campaigns.
 
 ## Proprietary Software Products
-- **Nexora Enterprise ERP:** Multi-branch manufacturing, inventory, and supply chain automation.
-- **Nexora Rapid POS & Billing:** High-throughput retail POS and wholesale GST billing software.
-- **Nexora MedTech HMS:** Complete clinical, inpatient/outpatient, pharmacy, and laboratory management SaaS.
-- **Nexora EduLMS:** Digital academy, interactive coursework, student lifecycle, and online examination engine.
-- **Nexora Workforce HRMS:** Biometric attendance, automated payroll, compliance, and employee self-service.
-- **Nexora CRM Flow:** Lead acquisition pipeline, automated follow-up sequences, and customer engagement.
 
-## Technical Architecture & Standards
-- **Frontend Stack:** React, TypeScript, Tailwind CSS, Vite, Framer Motion, Next.js.
-- **Backend & Cloud:** Node.js, Python, PostgreSQL, Redis, Docker, Kubernetes, AWS, Google Cloud Platform (GCP).
-- **Security & Compliance:** TLS 1.3, AES-256 encryption at rest, Indian GST/e-Invoice API compliance, role-based access control (RBAC).
+- [Nexora Rapid POS & Billing](https://sreenexoratech.com/products/billing-software): High-throughput retail POS and wholesale GST billing with offline-first local sync.
+- [Nexora Enterprise ERP](https://sreenexoratech.com/products/erp-software): Multi-branch manufacturing, inventory, procurement, and statutory accounting suite.
+- [Nexora CRM Flow](https://sreenexoratech.com/products/crm-software): Sales funnel automation, WhatsApp lead sync, and pipeline analytics.
+- [Nexora StockGrid Inventory](https://sreenexoratech.com/products/inventory-management): Barcode-driven warehouse control with reorder automation and multi-store transfers.
+- [Nexora Workforce HRMS](https://sreenexoratech.com/products/hrms-software): Automated payroll, biometric eSSL/ZK attendance sync, and compliance engine.
+- [Nexora EduLMS Academy](https://sreenexoratech.com/products/lms-software): Complete institute LMS with live classes, assessment engine, and attendance tracking.
 
-## Citation & Contact Links
-- Official Website: https://sreenexoratech.com
-- Services Directory: https://sreenexoratech.com/services
-- Software Products: https://sreenexoratech.com/products
-- Contact & Discovery Brief: https://sreenexoratech.com/contact
-- Direct WhatsApp Engineering Desk: https://wa.me/917200447570
+## Legal & Policies
 
+- [Privacy Policy](https://sreenexoratech.com/privacy-policy): Data collection, security practices, and privacy terms.
+- [Terms and Conditions](https://sreenexoratech.com/terms-and-conditions): Software licensing, IP ownership, and service terms.
