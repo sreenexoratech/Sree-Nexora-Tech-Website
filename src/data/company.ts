@@ -87,7 +87,79 @@ export const companyData: CompanyInfo = {
   },
   api: {
     contactEndpoint: CONTACT_API_ENDPOINT
-  }
+  },
+  leadership: [
+    {
+      id: 'founder',
+      name: 'Lokananthan A',
+      role: 'Founder',
+      badge: 'FOUNDER & LEADERSHIP',
+      bio: 'Leading Sree Nexora Tech Pvt Ltd with a commitment to clean software engineering, transparent client delivery, and scalable digital systems—helping businesses across Tamil Nadu and Pan-India modernize operations with custom software, ERP, billing, and digital growth solutions.',
+      email: 'srilogu146@gmail.com',
+      phones: [
+        {
+          raw: '+917200447570',
+          display: '+91 72004 47570'
+        },
+        {
+          raw: '+916380561611',
+          display: '+91 63805 61611'
+        }
+      ],
+      socials: [
+        {
+          platform: 'linkedin',
+          url: 'https://www.linkedin.com/in/lokananthan-a-b45738266/',
+          label: 'Connect with Lokananthan A on LinkedIn'
+        },
+        {
+          platform: 'whatsapp',
+          url: `https://wa.me/${COMPANY_WHATSAPP_NUMBER}?text=${encodeURIComponent(
+            'Hello Lokananthan, I would like to connect with you regarding Sree Nexora Tech.'
+          )}`,
+          label: 'Message Lokananthan A on WhatsApp'
+        },
+        {
+          platform: 'instagram',
+          url: 'https://www.instagram.com/srilogu007?cnvx=YmhtMTlua3d4aGh2',
+          label: 'Follow Lokananthan A on Instagram'
+        }
+      ]
+    },
+    {
+      id: 'director',
+      name: 'NithyaSree T',
+      role: 'Director',
+      badge: 'DIRECTOR & LEADERSHIP',
+      bio: 'Guiding operations, client success, and strategic delivery at Sree Nexora Tech Pvt Ltd—ensuring dependable project execution, responsive support, and high-trust technology partnerships for organizations across Tamil Nadu and Pan-India.',
+      email: 'nithyasreetamilan@gmail.com',
+      phones: [
+        {
+          raw: '+917200711737',
+          display: '+91 72007 11737'
+        }
+      ],
+      socials: [
+        {
+          platform: 'linkedin',
+          url: 'https://www.linkedin.com/in/nithya-sree-0b7915235/',
+          label: 'Connect with NithyaSree T on LinkedIn'
+        },
+        {
+          platform: 'whatsapp',
+          url: `https://wa.me/917200711737?text=${encodeURIComponent(
+            'Hello NithyaSree, I would like to connect with you regarding Sree Nexora Tech.'
+          )}`,
+          label: 'Message NithyaSree T on WhatsApp'
+        },
+        {
+          platform: 'instagram',
+          url: 'https://www.instagram.com/sriyathini?utm_source=ig_web_button_share_sheet&evlk=ZDNlZDc0MzIxNw==',
+          label: 'Follow NithyaSree T on Instagram'
+        }
+      ]
+    }
+  ]
 };
 
 /**

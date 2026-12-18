@@ -1,8 +1,10 @@
 import React from 'react';
 import { socialLinksData } from '../../data/company';
+import type { SocialLinkItem } from '../../types';
 import { cn } from '../../lib/utils';
 
 export interface SocialLinksProps {
+  links?: SocialLinkItem[];
   className?: string;
   iconClassName?: string;
   showLabels?: boolean;
@@ -42,14 +44,24 @@ const BrandIcon: React.FC<{ platform: string; className?: string }> = ({
   }
 };
 
+const PLATFORM_LABELS: Record<SocialLinkItem['platform'], string> = {
+  linkedin: 'LinkedIn',
+  whatsapp: 'WhatsApp',
+  instagram: 'Instagram',
+  facebook: 'Facebook',
+  twitter: 'Twitter',
+  github: 'GitHub'
+};
+
 export const SocialLinks: React.FC<SocialLinksProps> = ({
+  links = socialLinksData,
   className,
   iconClassName,
   showLabels = false
 }) => {
   return (
     <div className={cn('flex flex-wrap items-center gap-2.5', className)}>
-      {socialLinksData.map((social) => (
+      {links.map((social) => (
         <a
           key={social.platform}
           href={social.url}
@@ -70,7 +82,7 @@ export const SocialLinks: React.FC<SocialLinksProps> = ({
             className="w-4 h-4 flex-shrink-0 group-hover:scale-110 transition-transform"
           />
           {showLabels && (
-            <span className="capitalize">{social.platform}</span>
+            <span>{PLATFORM_LABELS[social.platform] ?? social.platform}</span>
           )}
         </a>
       ))}

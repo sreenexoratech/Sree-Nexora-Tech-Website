@@ -223,3 +223,21 @@
     scroll-behavior: auto !important;
   }
 }
+
+/* Protected media container: prevent selection, drag, and mobile save callouts */
+.protected-media,
+.protected-media * {
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
+  -webkit-touch-callout: none;
+  -webkit-user-drag: none;
+  user-drag: none;
+}
+
+@media print {
+  .protected-media canvas {
+    visibility: hidden !important;
+  }
+}

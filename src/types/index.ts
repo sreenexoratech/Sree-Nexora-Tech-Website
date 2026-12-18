@@ -77,6 +77,20 @@ export interface SocialLinkItem {
   label: string;
 }
 
+export interface LeadershipMember {
+  id: 'founder' | 'director';
+  name: string;
+  role: string;
+  badge: string;
+  bio: string;
+  email: string;
+  phones: {
+    raw: string;
+    display: string;
+  }[];
+  socials: SocialLinkItem[];
+}
+
 export interface CompanyInfo {
   legalName: string;
   brandName: string;
@@ -118,4 +132,5 @@ export interface CompanyInfo {
   api: {
     contactEndpoint: string | null;
   };
+  leadership: LeadershipMember[];
 }

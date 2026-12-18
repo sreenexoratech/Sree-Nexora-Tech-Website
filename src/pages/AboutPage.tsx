@@ -5,6 +5,10 @@ import { ContactCTA } from '../components/common/ContactCTA';
 import { TechBackground } from '../components/common/TechBackground';
 import { companyData } from '../data/company';
 import { SEOHead } from '../components/common/SEOHead';
+import { ProtectedPortrait } from '../components/common/ProtectedPortrait';
+import { SocialLinks } from '../components/common/SocialLinks';
+import founderPhoto from '../assets/founder-lokananthan.jpg';
+import directorPhoto from '../assets/director-nithyasree.jpg';
 import { getOrganizationSchema, getBreadcrumbSchema } from '../lib/schema';
 import { ScrollReveal, StaggerContainer, StaggerItem } from '../components/common/ScrollReveal';
 import {
@@ -19,7 +23,11 @@ import {
   Target,
   Zap,
   ArrowRight,
-  Lock
+  Lock,
+  Mail,
+  Phone,
+  UserCheck,
+  MapPin
 } from 'lucide-react';
 
 export const AboutPage: React.FC = () => {
@@ -208,6 +216,97 @@ export const AboutPage: React.FC = () => {
           </div>
         </div>
       </ScrollReveal>
+
+      {/* ========================================================
+          LEADERSHIP SECTION (Founder & Director)
+         ======================================================== */}
+      <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mb-24 z-10 space-y-10">
+        {companyData.leadership.map((leader) => {
+          const portraitSrc = leader.id === 'founder' ? founderPhoto : directorPhoto;
+          return (
+            <ScrollReveal key={leader.id} direction="up">
+              <div className="p-8 sm:p-12 lg:p-14 rounded-[22px] bg-[#070D18]/90 border border-[#258BFF]/25 backdrop-blur-2xl relative overflow-hidden shadow-[0_20px_50px_rgba(3,5,10,0.95)]">
+                <div className="absolute -bottom-24 -left-24 w-72 h-72 bg-[#1264FF]/15 rounded-full blur-[110px] pointer-events-none" />
+                <div className="absolute top-0 right-0 w-72 h-72 bg-[#00C8FF]/10 rounded-full blur-[110px] pointer-events-none" />
+
+                <div className="relative grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+                  {/* Protected Leadership Portrait */}
+                  <div className="lg:col-span-4 flex justify-center">
+                    <div className="relative w-full max-w-[300px] sm:max-w-[320px]">
+                      <div className="absolute -inset-1 rounded-[22px] bg-gradient-to-br from-[#00C8FF]/40 via-[#258BFF]/20 to-[#1264FF]/40 blur-md opacity-70 pointer-events-none" />
+                      <ProtectedPortrait
+                        src={portraitSrc}
+                        alt={`${leader.name}, ${leader.role} of ${companyData.legalName}`}
+                        className="relative w-full aspect-[3/4] rounded-[18px] border border-[#00C8FF]/35 bg-[#03050A] shadow-[0_16px_40px_rgba(0,200,255,0.16)]"
+                      />
+                    </div>
+                  </div>
+
+                  {/* Leadership Details */}
+                  <div className="lg:col-span-8 space-y-6">
+                    <div>
+                      <div className="inline-flex items-center gap-2 text-xs font-mono font-bold tracking-wider text-[#00C8FF] uppercase mb-3">
+                        <UserCheck className="w-4 h-4" />
+                        <span>{leader.badge}</span>
+                      </div>
+                      <h2 className="text-2xl sm:text-4xl font-extrabold text-[#F8FAFC] tracking-tight">
+                        {leader.name}
+                      </h2>
+                      <p className="mt-2 text-sm sm:text-base font-semibold text-[#00C8FF]">
+                        {leader.role} &bull; {companyData.legalName}
+                      </p>
+                    </div>
+
+                    <p className="text-sm sm:text-base text-[#AAB7C8] leading-relaxed max-w-2xl">
+                      {leader.bio}
+                    </p>
+
+                    <div className="pt-2 border-t border-[#258BFF]/20">
+                      <span className="block text-xs font-mono font-bold tracking-wider text-[#C0C7D1] uppercase mb-3">
+                        Direct Contact
+                      </span>
+                      <div className="flex flex-wrap gap-3">
+                        {leader.phones.map((phone) => (
+                          <a
+                            key={phone.raw}
+                            href={`tel:${phone.raw}`}
+                            className="inline-flex items-center gap-2.5 px-4 py-2.5 rounded-xl bg-[#03050A]/90 border border-[#258BFF]/30 hover:border-[#00C8FF]/60 text-sm font-mono font-semibold text-[#F8FAFC] hover:text-[#00C8FF] transition-all duration-200 shadow-[0_6px_20px_rgba(3,5,10,0.75)]"
+                          >
+                            <Phone className="w-4 h-4 text-[#00C8FF] flex-shrink-0" />
+                            <span>{phone.display}</span>
+                          </a>
+                        ))}
+                        <a
+                          href={`mailto:${leader.email}`}
+                          className="inline-flex items-center gap-2.5 px-4 py-2.5 rounded-xl bg-[#03050A]/90 border border-[#258BFF]/30 hover:border-[#00C8FF]/60 text-sm font-mono font-semibold text-[#F8FAFC] hover:text-[#00C8FF] transition-all duration-200 shadow-[0_6px_20px_rgba(3,5,10,0.75)]"
+                        >
+                          <Mail className="w-4 h-4 text-[#00C8FF] flex-shrink-0" />
+                          <span>{leader.email}</span>
+                        </a>
+                        <div className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-[#0A1424]/70 border border-[#258BFF]/20 text-xs font-medium text-[#AAB7C8]">
+                          <MapPin className="w-4 h-4 text-[#00C8FF] flex-shrink-0" />
+                          <span>{companyData.headquarters.addressLine}</span>
+                        </div>
+                      </div>
+                    </div>
+
+                    <div>
+                      <span className="block text-xs font-mono font-bold tracking-wider text-[#C0C7D1] uppercase mb-3">
+                        Connect with {leader.role}
+                      </span>
+                      <SocialLinks
+                        links={leader.socials}
+                        showLabels
+                        iconClassName="px-4 py-2.5 rounded-xl bg-[#03050A]/90 border-[#258BFF]/30 hover:border-[#00C8FF]/60 text-[#F8FAFC] hover:text-[#00C8FF] hover:bg-[#0A1424]/90 text-xs sm:text-sm font-semibold shadow-[0_6px_20px_rgba(3,5,10,0.75)]"
+                      />
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </ScrollReveal>
+          );
+        })}
+      </div>
 
       {/* ========================================================
           OUR MISSION & OUR VISION
