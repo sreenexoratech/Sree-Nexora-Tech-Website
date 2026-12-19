@@ -91,6 +91,15 @@ export interface LeadershipMember {
   socials: SocialLinkItem[];
 }
 
+export interface TeamMember {
+  id: string;
+  name: string;
+  role: string;
+  department: 'Engineering' | 'Business Development' | 'Digital Marketing';
+  photo: string;
+  summary: string;
+}
+
 export interface CompanyInfo {
   legalName: string;
   brandName: string;

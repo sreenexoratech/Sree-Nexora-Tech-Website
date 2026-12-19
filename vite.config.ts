@@ -59,6 +59,12 @@ function getStaticRoutesMeta(): RouteMeta[] {
         'Learn about Sree Nexora Tech Pvt Ltd: corporate mission, engineering philosophy, and enterprise capabilities serving Tamil Nadu and Pan-India.',
     },
     {
+      path: 'our-team',
+      title: 'Our Team | Leadership, Engineers & Growth Specialists | Sree Nexora Tech',
+      description:
+        'Meet the leadership and core team behind Sree Nexora Tech Pvt Ltd: Founder & Manager, Director & HR, developers, business development, and digital marketing.',
+    },
+    {
       path: 'services',
       title: 'Enterprise IT Services & Custom Software | Sree Nexora Tech',
       description:

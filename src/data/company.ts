@@ -92,8 +92,8 @@ export const companyData: CompanyInfo = {
     {
       id: 'founder',
       name: 'Lokananthan A',
-      role: 'Founder',
-      badge: 'FOUNDER & LEADERSHIP',
+      role: 'Founder & Manager',
+      badge: 'FOUNDER & MANAGER',
       bio: 'Leading Sree Nexora Tech Pvt Ltd with a commitment to clean software engineering, transparent client delivery, and scalable digital systems—helping businesses across Tamil Nadu and Pan-India modernize operations with custom software, ERP, billing, and digital growth solutions.',
       email: 'srilogu146@gmail.com',
       phones: [
@@ -129,8 +129,8 @@ export const companyData: CompanyInfo = {
     {
       id: 'director',
       name: 'NithyaSree T',
-      role: 'Director',
-      badge: 'DIRECTOR & LEADERSHIP',
+      role: 'Director & HR',
+      badge: 'DIRECTOR & HR',
       bio: 'Guiding operations, client success, and strategic delivery at Sree Nexora Tech Pvt Ltd—ensuring dependable project execution, responsive support, and high-trust technology partnerships for organizations across Tamil Nadu and Pan-India.',
       email: 'nithyasreetamilan@gmail.com',
       phones: [

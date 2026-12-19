@@ -64,7 +64,7 @@ export const Navbar: React.FC = () => {
           </div>
 
           {/* Desktop Navigation Links */}
-          <nav className="hidden lg:flex items-center gap-1 xl:gap-2">
+          <nav className="hidden lg:flex items-center gap-0.5 xl:gap-1.5">
             {navigationLinks.map((item) => {
               if (item.children) {
                 return (
@@ -78,7 +78,7 @@ export const Navbar: React.FC = () => {
                       to={item.href}
                       className={({ isActive }) =>
                         cn(
-                          'inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs xl:text-sm font-semibold transition-all duration-200',
+                          'inline-flex items-center gap-1.5 px-2.5 xl:px-3.5 py-2 rounded-xl text-xs xl:text-sm font-semibold whitespace-nowrap transition-all duration-200',
                           isActive || location.pathname.startsWith('/services')
                             ? 'text-[#00C8FF] bg-[#1264FF]/20 border border-[#00C8FF]/40 shadow-[0_0_15px_rgba(0,200,255,0.25)]'
                             : 'text-[#AAB7C8] hover:text-[#F8FAFC] hover:bg-[#0A1424]/80'
@@ -135,7 +135,7 @@ export const Navbar: React.FC = () => {
                   <a
                     key={item.title}
                     href={item.href}
-                    className="px-3.5 py-2 rounded-xl text-xs xl:text-sm font-semibold text-[#AAB7C8] hover:text-[#F8FAFC] hover:bg-[#0A1424]/80 transition-all duration-200"
+                    className="px-2.5 xl:px-3.5 py-2 rounded-xl text-xs xl:text-sm font-semibold text-[#AAB7C8] hover:text-[#F8FAFC] hover:bg-[#0A1424]/80 whitespace-nowrap transition-all duration-200"
                   >
                     {item.title}
                   </a>
@@ -148,7 +148,7 @@ export const Navbar: React.FC = () => {
                   to={item.href}
                   className={({ isActive }) =>
                     cn(
-                      'px-3.5 py-2 rounded-xl text-xs xl:text-sm font-semibold transition-all duration-200',
+                      'px-2.5 xl:px-3.5 py-2 rounded-xl text-xs xl:text-sm font-semibold whitespace-nowrap transition-all duration-200',
                       isActive
                         ? 'text-[#00C8FF] bg-[#1264FF]/20 border border-[#00C8FF]/40 shadow-[0_0_15px_rgba(0,200,255,0.25)]'
                         : 'text-[#AAB7C8] hover:text-[#F8FAFC] hover:bg-[#0A1424]/80'

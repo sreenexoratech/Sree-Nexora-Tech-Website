@@ -6,6 +6,7 @@ import { HomePage } from './pages/HomePage';
 
 // Code Splitting with React.lazy for secondary routes
 const AboutPage = lazy(() => import('./pages/AboutPage').then(m => ({ default: m.AboutPage })));
+const OurTeamPage = lazy(() => import('./pages/OurTeamPage').then(m => ({ default: m.OurTeamPage })));
 const ServicesPage = lazy(() => import('./pages/ServicesPage').then(m => ({ default: m.ServicesPage })));
 const ServiceDetailPage = lazy(() => import('./pages/ServiceDetailPage').then(m => ({ default: m.ServiceDetailPage })));
 const ProductsPage = lazy(() => import('./pages/ProductsPage').then(m => ({ default: m.ProductsPage })));
@@ -27,6 +28,14 @@ export function App() {
             element={
               <Suspense fallback={<PageLoader />}>
                 <AboutPage />
+              </Suspense>
+            }
+          />
+          <Route
+            path="our-team"
+            element={
+              <Suspense fallback={<PageLoader />}>
+                <OurTeamPage />
               </Suspense>
             }
           />

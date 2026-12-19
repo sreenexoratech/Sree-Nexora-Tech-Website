@@ -14,6 +14,7 @@ Sree Nexora Tech Pvt Ltd (Brand: Nexora Tech) designs, builds, and deploys scala
 
 - [Home](https://www.sreenexoratech.com/): Overview of enterprise software engineering, turnkey SaaS products, tech stack, portfolio, and FAQ.
 - [About Nexora](https://www.sreenexoratech.com/about): Company mission, engineering principles, IP ownership policy, and core capabilities.
+- [Our Team](https://www.sreenexoratech.com/our-team): Leadership (Founder & Manager, Director & HR), software developers, business development, and digital marketing team.
 - [Services Directory](https://www.sreenexoratech.com/services): Full catalog of 10 enterprise IT and software development verticals.
 - [Software Products](https://www.sreenexoratech.com/products): Turnkey business software suite with demos and architecture specifications.
 - [Book a Strategy Call](https://www.sreenexoratech.com/book-a-call): Schedule a 30-minute technical architecture discovery session.
